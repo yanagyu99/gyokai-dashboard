@@ -29,7 +29,7 @@ settings:
     - "【人事】"
     - "人事異動"
     - "人事のお知らせ"
-  user_agent: "gyokai-dashboard/1.0 (+https://github.com/; 週1回程度の閲覧用ダッシュボード)"
+    user_agent: "gyokai-dashboard/1.0 (+https://github.com/yanagyu99/gyokai-dashboard)"
 
 sources:
   # ---- 業界 ----
