@@ -26,10 +26,10 @@ settings:
   keep_days: 120
   min_title_length: 8
   exclude:            # 全ソース共通で外す語（タイトル）
-  - "【人事】"
-  - "人事異動"
-  - "人事のお知らせ"
-    user_agent: "gyokai-dashboard/1.0 (+https://github.com/yanagyu99/gyokai-dashboard)"
+    - "【人事】"
+    - "人事異動"
+    - "人事のお知らせ"
+  user_agent: "gyokai-dashboard/1.0 (+https://github.com/yanagyu99/gyokai-dashboard)"
 
 sources:
   # ---- 業界 ----
