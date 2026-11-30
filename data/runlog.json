@@ -5,166 +5,166 @@
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 8,
+   "new": 0,
    "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.9,
-   "baseline": true
+   "sec": 0.7,
+   "baseline": false
   },
   "shinbunka_headline": {
    "name": "新文化 本紙ヘッドライン",
    "how": "RSS https://www.shinbunka.co.jp/cat/headline/feed",
    "found": 10,
-   "new": 10,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 0.9,
-   "baseline": true
+   "sec": 0.7,
+   "baseline": false
   },
   "jbpa": {
    "name": "書協",
    "how": "ページ解析",
    "found": 19,
-   "new": 19,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.1,
-   "baseline": true
+   "sec": 0.9,
+   "baseline": false
   },
   "jepa_seminar": {
    "name": "JEPA セミナー",
    "how": "ページ解析",
    "found": 12,
-   "new": 12,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.6,
-   "baseline": true
+   "sec": 1.3,
+   "baseline": false
   },
   "jepa_news": {
    "name": "JEPA ニュース",
    "how": "ページ解析",
    "found": 10,
-   "new": 10,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.1,
-   "baseline": true
+   "sec": 1.0,
+   "baseline": false
   },
   "ndl_ca": {
    "name": "NDL カレントアウェアネス",
    "how": "RSS",
    "found": 20,
-   "new": 4,
+   "new": 0,
    "excluded": 0,
    "unmatched": 16,
    "error": null,
-   "sec": 1.2,
-   "baseline": true
+   "sec": 1.0,
+   "baseline": false
   },
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
    "found": 6,
-   "new": 3,
+   "new": 0,
    "excluded": 0,
    "unmatched": 3,
    "error": null,
    "sec": 0.4,
-   "baseline": true
+   "baseline": false
   },
   "egov_pcm_result": {
    "name": "パブリック・コメント（結果公示）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_result.xml",
    "found": 15,
-   "new": 1,
+   "new": 0,
    "excluded": 0,
    "unmatched": 14,
    "error": null,
    "sec": 1.2,
-   "baseline": true
+   "baseline": false
   },
   "nta": {
    "name": "国税庁",
    "how": "ページ解析",
    "found": 40,
-   "new": 13,
+   "new": 0,
    "excluded": 5,
    "unmatched": 22,
    "error": null,
-   "sec": 2.1,
-   "baseline": true
+   "sec": 0.5,
+   "baseline": false
   },
   "kanpo": {
    "name": "官報（目次）",
    "how": "ページ解析",
    "found": 85,
-   "new": 4,
+   "new": 0,
    "excluded": 0,
    "unmatched": 80,
    "error": null,
-   "sec": 2.0,
-   "baseline": true
+   "sec": 1.7,
+   "baseline": false
   },
   "retio": {
    "name": "不動産適正取引推進機構（宅建）",
    "how": "ページ解析",
    "found": 8,
-   "new": 8,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.1,
-   "baseline": true
+   "sec": 1.6,
+   "baseline": false
   },
   "jafp": {
    "name": "日本FP協会",
    "how": "ページ解析",
    "found": 4,
-   "new": 2,
+   "new": 0,
    "excluded": 0,
    "unmatched": 2,
    "error": null,
-   "sec": 0.8,
-   "baseline": true
+   "sec": 0.5,
+   "baseline": false
   },
   "kentei": {
    "name": "日本商工会議所（検定）",
    "how": "RSS（ページ内で発見）https://www.kentei.ne.jp/feed",
    "found": 10,
-   "new": 4,
+   "new": 0,
    "excluded": 5,
    "unmatched": 1,
    "error": null,
-   "sec": 1.1,
-   "baseline": true
+   "sec": 0.8,
+   "baseline": false
   },
   "anta": {
    "name": "全国旅行業協会",
    "how": "ページ解析",
    "found": 16,
-   "new": 7,
+   "new": 0,
    "excluded": 0,
    "unmatched": 9,
    "error": null,
-   "sec": 1.4,
-   "baseline": true
+   "sec": 2.2,
+   "baseline": false
   },
   "exam": {
    "name": "安全衛生技術試験協会",
    "how": "ページ解析",
    "found": 19,
-   "new": 5,
+   "new": 0,
    "excluded": 0,
    "unmatched": 14,
    "error": null,
-   "sec": 2.9,
-   "baseline": true
+   "sec": 1.8,
+   "baseline": false
   },
   "jctc": {
    "name": "全国建設研修センター",
@@ -174,26 +174,26 @@
    "excluded": 0,
    "unmatched": 10,
    "error": null,
-   "sec": 1.2,
+   "sec": 0.6,
    "baseline": false
   },
   "shiken": {
    "name": "電気技術者試験センター",
    "how": "ページ解析",
    "found": 16,
-   "new": 16,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.8,
-   "baseline": true
+   "sec": 1.4,
+   "baseline": false
   }
  },
  "laws": {
-  "method": "API",
-  "rows": 16,
+  "method": "更新ページ（予備）",
+  "rows": 7,
   "events": 0,
   "errors": [],
-  "sec": 0.6
+  "sec": 0.5
  }
 }
