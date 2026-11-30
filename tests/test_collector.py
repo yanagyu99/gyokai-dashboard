@@ -314,3 +314,12 @@ def test_curate_main_with_ai(tmp_path, monkeypatch):
     assert c.main(["--today", "2026-12-04"]) == 0
     w = json.loads((tmp_path / "weekly.json").read_text(encoding="utf-8"))
     assert w["method"] == "ai" and [p["id"] for p in w["picks"]] == ["b", "a"]
+
+
+def test_issue_body_and_feed_tail():
+    assert extract.clean_summary("AIによる図書館の変化 […] The post 【本紙ヘッドライン】2026年11月26日号 first appeared on 新文化オンライン .") == "AIによる図書館の変化"
+    html = """<html><body><header><a>メニュー</a></header><article><h1>【本紙ヘッドライン】2026年11月26日号</h1>
+<div class="entry-content"><p>AIによる図書館の変化／「所蔵」から「利用」へ（1面）</p><p>トーハン　連結中間決算（2面）</p>
+<p>The post 【本紙ヘッドライン】 first appeared on 新文化オンライン.</p></div></article><footer>著作権</footer></body></html>"""
+    body = extract.article_text(html)
+    assert body.split("\n") == ["AIによる図書館の変化／「所蔵」から「利用」へ（1面）", "トーハン 連結中間決算（2面）"]

@@ -74,7 +74,7 @@ def parse_feed(xml_text: str | bytes, base_url: str = "") -> list[Entry]:
             if d:
                 break
         body = fields.get("encoded") or fields.get("description") or fields.get("summary") or fields.get("content", "")
-        summary = BeautifulSoup(body, "html.parser").get_text(" ", strip=True)
+        summary = clean_summary(BeautifulSoup(body, "html.parser").get_text(" ", strip=True))
         entries.append(Entry(title=title, url=urljoin(base_url, link), date=d, summary=summary[:1500]))
     return entries
 
@@ -201,6 +201,31 @@ def parse_html(html: str, base_url: str, *, dates: str = "required", scope: str 
             if len(entries) >= max_items:
                 return entries
     return entries
+
+
+_FEED_TAIL = re.compile(r"(\[(…|&#8230;|\.\.\.)\])?\s*The post .*? first appeared on .*$", re.S)
+
+
+def clean_summary(text: str) -> str:
+    """RSSの抜粋の末尾に付く定型文（「The post … first appeared on …」）を外す。"""
+    return _FEED_TAIL.sub("", text or "").strip()
+
+
+def article_text(html: str, limit: int = 1500) -> str:
+    """記事ページから本文を行ごとに取り出す（号ごとの見出し枠用）。"""
+    soup = BeautifulSoup(html, "lxml")
+    for t in soup(["script", "style", "noscript", "nav", "header", "footer", "aside", "form"]):
+        t.decompose()
+    node = None
+    for sel in (".entry-content", ".post-content", ".article-body", "article", "main"):
+        node = soup.select_one(sel)
+        if node is not None:
+            break
+    if node is None:
+        return ""
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in node.get_text("\n").split("\n")]
+    lines = [ln for ln in lines if ln and not ln.startswith(("The post ", "シェア", "Tweet"))]
+    return clean_summary("\n".join(lines))[:limit]
 
 
 def find_follow_links(html: str, base_url: str, pattern: str, limit: int = 3) -> list[str]:

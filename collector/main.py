@@ -49,6 +49,21 @@ class Fetcher:
 
 def collect_source(src: dict, fetch: Fetcher, settings: dict) -> tuple[list[extract.Entry], str]:
     """1ソース分の記事を取る。戻り値は (記事, 取り方の説明)。"""
+    entries, how = _collect_entries(src, fetch, settings)
+    if src.get("kind") == "issue":
+        # 号ごとの見出し枠：新しい2号分は記事ページを開いて本文（各面の見出し）を取る
+        for e in entries[:2]:
+            try:
+                text, _ = fetch.get(e.url)
+                body = extract.article_text(text)
+                if len(body) > len(e.summary):
+                    e.summary = body
+            except Exception:
+                pass
+    return entries, how
+
+
+def _collect_entries(src: dict, fetch: Fetcher, settings: dict) -> tuple[list[extract.Entry], str]:
     max_items = src.get("max_items", 50)
     min_len = src.get("min_title_length", settings.get("min_title_length", 8))
     kind = src.get("type", "auto")
@@ -195,6 +210,7 @@ def main(argv=None) -> int:
     items: list[dict] = load_json(DATA / "items.json", [])
     store: dict = load_json(DATA / "laws.json", {})
     known = {it["id"] for it in items}
+    by_id = {it["id"]: it for it in items}
     known_sources = {it["source"] for it in items}
     fetch = Fetcher(settings)
     sources = [s for s in cfg["sources"] if s.get("enabled", True) and (not only or s["id"] in only)]
@@ -233,6 +249,9 @@ def main(argv=None) -> int:
                 samples.append(f"[{score:.1f}] {e.date or '日付なし'} {title}" + (f" ｜{'・'.join(labels)}" if labels else ""))
             it = make_item(src, title, e.url, e.date, today, score, labels, baseline, summary=e.summary)
             if it["id"] in known:
+                # 号ごとの見出し枠は、本文がより長く取れたら差し替える
+                if src.get("kind") == "issue" and it["id"] in by_id and len(it["summary"]) > len(by_id[it["id"]].get("summary", "")):
+                    by_id[it["id"]]["summary"] = it["summary"]
                 continue
             known.add(it["id"])
             new_items.append(it)

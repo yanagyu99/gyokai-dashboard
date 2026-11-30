@@ -55,6 +55,7 @@
   function renderWeekly(weekly, byId) {
     const list = $("weekly-list");
     if (!weekly || !weekly.picks || !weekly.picks.length) {
+      $("weekly-tag").style.display = "none";
       list.replaceWith(el("p", "empty", "まだ選別されていません（毎週金曜の朝に更新）。"));
       return;
     }
