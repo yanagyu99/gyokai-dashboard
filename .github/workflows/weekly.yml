@@ -1,0 +1,51 @@
+# 週1回の選別（AI）。毎日の収集（1:47）のあとに動く。
+name: weekly
+
+on:
+  schedule:
+    # 毎週金曜 2:17（日本時間）＝ 木曜 17:17（UTC）
+    - cron: "17 17 * * 4"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "結果を保存しない（試しに動かすだけ）"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect          # 毎日の収集と同時に動かない
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 週次選別
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then python -m collector.curate --dry-run; else python -m collector.curate; fi
+      - name: 結果を保存
+        if: github.event_name == 'schedule' || inputs.dry_run == false
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --quiet
+          git add data/weekly.json
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "週次選別 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git push
+          fi
