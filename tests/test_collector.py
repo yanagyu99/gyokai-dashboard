@@ -252,3 +252,65 @@ def test_title_cleanup_and_dedupe():
     assert len([e for e in es if "管工事" in e.title]) == 1          # ほぼ同じ見出しは1件に
     long = [e for e in es if "林 和弘" in e.title][0]
     assert len(long.title) <= 101 and long.title.endswith("…")
+
+
+# ---------------------------------------------------------------- 週次選別
+def _sample_items():
+    base = {"source": "s", "source_name": "S", "group": "業界", "kind": "news", "url": "u", "date": None,
+            "labels": [], "summary": "", "important": False}
+    return [
+        {**base, "id": "a", "title": "FP技能検定CBTの変更", "first_seen": "2026-12-03", "score": 4.5, "labels": ["FP（2級・3級）"], "baseline": False},
+        {**base, "id": "b", "title": "書店の話題", "first_seen": "2026-12-02", "score": 1.0, "baseline": False},
+        {**base, "id": "c", "title": "初回取得の記事", "first_seen": "2026-12-01", "score": 4.0, "baseline": True},
+        {**base, "id": "d", "title": "古い記事", "first_seen": "2026-11-20", "score": 4.0, "baseline": False},
+        {**base, "id": "e", "title": "ヘッドライン", "first_seen": "2026-12-03", "score": 2.0, "baseline": False, "kind": "issue"},
+    ]
+
+
+def test_curate_candidates_and_fallback():
+    from collector import curate
+    cands = curate.week_candidates(_sample_items(), date(2026, 12, 4))
+    assert [c["id"] for c in cands] == ["a", "b"]          # 初回・古い・号の見出しは除く。点数順
+    fb = curate.fallback(cands)
+    assert fb["picks"][0] == {"id": "a", "reason": "FP（2級・3級）"}
+    prompt = curate.build_prompt(cands)
+    assert "id=a" in prompt and "FP技能検定CBTの変更" in prompt
+
+
+def test_curate_parse_response():
+    from collector import curate
+    text = '```json\n{"overview": "試験制度の変更が目立つ週。", "picks": [{"id": "a", "reason": "CBTの変更点"}, {"id": "zzz", "reason": "架空"}, {"id": "a", "reason": "重複"}]}\n```'
+    r = curate.parse_response(text, {"a", "b"})
+    assert r["picks"] == [{"id": "a", "reason": "CBTの変更点"}]   # 候補にない id と重複は捨てる
+    assert curate.parse_response("ごめんなさい", {"a"}) is None
+    assert curate.parse_response('{"picks": []}', {"a"}) is None
+
+
+def test_curate_main_without_key(tmp_path, monkeypatch):
+    import json
+    import collector.curate as c
+    (tmp_path / "items.json").write_text(json.dumps(_sample_items(), ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(c, "DATA", tmp_path)
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    assert c.main(["--today", "2026-12-04"]) == 0
+    w = json.loads((tmp_path / "weekly.json").read_text(encoding="utf-8"))
+    assert w["method"] == "keywords" and w["picks"][0]["id"] == "a" and "APIキー" in w["note"]
+
+
+def test_curate_main_with_ai(tmp_path, monkeypatch):
+    import json
+    import collector.curate as c
+    (tmp_path / "items.json").write_text(json.dumps(_sample_items(), ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(c, "DATA", tmp_path)
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy")
+
+    class R:
+        status_code = 200
+        def raise_for_status(self): pass
+        def json(self):
+            return {"candidates": [{"content": {"parts": [{"text": '{"overview": "概要", "picks": [{"id": "b", "reason": "業界の動き"}, {"id": "a", "reason": "改訂の判断材料"}]}'}]}}]}
+
+    monkeypatch.setattr(c.requests, "post", lambda *a, **k: R())
+    assert c.main(["--today", "2026-12-04"]) == 0
+    w = json.loads((tmp_path / "weekly.json").read_text(encoding="utf-8"))
+    assert w["method"] == "ai" and [p["id"] for p in w["picks"]] == ["b", "a"]

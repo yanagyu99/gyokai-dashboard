@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>業界ダッシュボード</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>業界ダッシュボード</h1>
+    <p class="meta" id="meta">読み込み中…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="weekly" class="card">
+    <div class="head"><h2>今週のピックアップ</h2><span id="weekly-tag" class="tag"></span></div>
+    <p id="weekly-range" class="sub"></p>
+    <p id="weekly-overview" class="overview"></p>
+    <ol id="weekly-list" class="picks"></ol>
+  </section>
+
+  <section id="laws" class="card">
+    <div class="head"><h2>法令の動き</h2></div>
+    <p class="sub">見張っている法令の改正。決まったときと、施行の約3か月前・約1か月前に出ます。</p>
+    <ul id="law-events" class="list"></ul>
+    <details id="law-upcoming-box">
+      <summary>施行予定の一覧</summary>
+      <table class="tbl"><thead><tr><th>施行日</th><th>法令</th><th>あと</th></tr></thead><tbody id="law-upcoming"></tbody></table>
+    </details>
+  </section>
+
+  <section id="issue" class="card">
+    <div class="head"><h2>新文化 今週号の見出し</h2></div>
+    <p id="issue-title" class="sub"></p>
+    <p id="issue-body" class="issue-body"></p>
+  </section>
+
+  <section id="news" class="card">
+    <div class="head"><h2>記事一覧</h2><span id="news-count" class="sub"></span></div>
+    <div class="filters">
+      <label>期間
+        <select id="f-period">
+          <option value="since">前回見てから</option>
+          <option value="7">1週間</option>
+          <option value="30">1か月</option>
+          <option value="all">すべて（最大120日）</option>
+        </select>
+      </label>
+      <label>分類
+        <select id="f-group"><option value="">すべて</option></select>
+      </label>
+      <label>テーマ・資格
+        <select id="f-label"><option value="">すべて</option></select>
+      </label>
+      <label class="chk"><input type="checkbox" id="f-important"> 重要だけ</label>
+      <input type="search" id="f-q" placeholder="見出しを検索">
+    </div>
+    <div id="news-list"></div>
+  </section>
+
+  <section class="card small">
+    <details>
+      <summary>収集の状況</summary>
+      <ul id="status" class="status"></ul>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  個人で作成した非公式のまとめです。各サイトの見出しとリンクのみを掲載しています。記事の内容は必ずリンク先でご確認ください。
+  「AI要約」と表示した一言は、AIが見出しをもとに書いたもので、誤りを含むことがあります。
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
