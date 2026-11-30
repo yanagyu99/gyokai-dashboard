@@ -1,0 +1,222 @@
+# 収集するソースの一覧。ソースを足すときは、この一覧に1件足すだけでよい。
+#
+# 項目の意味
+#   id          : 英数字の識別名（変えない）
+#   name        : 画面に出す名前
+#   group       : 画面での分類（業界 / 法令・制度 / 実施団体）
+#   url         : 取りに行くページ
+#   type        : auto = ページにRSSがあればRSS、なければページから「日付＋リンク」を拾う
+#                 rss  = urlがRSS（またはAtom）
+#                 html = ページから拾う（RSSを探さない）
+#   feeds       : （任意）先に試すRSSのURL。取れなければ url のページを使う
+#   dates       : required = 日付のある項目だけ拾う / optional = 日付がなくても拾う（差分で新着を判定）
+#   require_match : true = 重み表のどれかに当たった記事だけ残す
+#   base_score  : 重み表に当たらなかったときの点（0なら残しても点なし）
+#   bonus       : 重み表に当たったときに足す点（公式の告知など）
+#   keywords    : （任意）このソースだけで使う追加キーワード。書き方は「語: 重み」
+#   exclude     : （任意）タイトルにこの語が入っていたら外す（全ソース共通の除外は settings に）
+#   scope       : （任意）ページ内で拾う範囲のCSSセレクタ（例: "main"）
+#   follow      : （任意）一覧ページからさらに開くリンクの文字（正規表現）
+#   kind        : （任意）issue = 号ごとの見出し枠に出す
+#   max_items   : 1回に拾う上限
+#   enabled     : false にすると止める
+
+settings:
+  timeout_sec: 15
+  keep_days: 120
+  min_title_length: 8
+  exclude:            # 全ソース共通で外す語（タイトル）
+    - "【人事】"
+    - "人事異動"
+    - "人事のお知らせ"
+  user_agent: "gyokai-dashboard/1.0 (+https://github.com/; 週1回程度の閲覧用ダッシュボード)"
+
+sources:
+  # ---- 業界 ----
+  - id: shinbunka
+    name: 新文化
+    group: 業界
+    url: https://www.shinbunka.co.jp/cat/newsflash
+    feeds: [https://www.shinbunka.co.jp/cat/newsflash/feed, https://www.shinbunka.co.jp/feed]
+    type: auto
+    dates: required
+    base_score: 1
+    max_items: 40
+
+  - id: shinbunka_headline
+    name: 新文化 本紙ヘッドライン
+    group: 業界
+    url: https://www.shinbunka.co.jp/cat/headline
+    type: auto
+    dates: required
+    base_score: 1
+    kind: issue
+    max_items: 10
+
+  - id: jbpa
+    name: 書協
+    group: 業界
+    url: https://www.jbpa.or.jp/
+    type: html
+    dates: optional     # 日付のない項目があるので差分で判定
+    min_title_length: 12
+    base_score: 1
+    max_items: 30
+
+  - id: jepa_seminar
+    name: JEPA セミナー
+    group: 業界
+    url: https://www.jepa.or.jp/seminar/
+    type: auto
+    dates: optional
+    min_title_length: 12
+    base_score: 1
+    max_items: 20
+
+  - id: jepa_news
+    name: JEPA ニュース
+    group: 業界
+    url: https://www.jepa.or.jp/pressrelease/
+    type: auto
+    dates: required
+    base_score: 1
+    max_items: 20
+
+  - id: ndl_ca
+    name: NDL カレントアウェアネス
+    group: 業界
+    url: https://current.ndl.go.jp/car-rss
+    type: rss
+    dates: optional
+    require_match: true   # 図書館の話題が多いので、重み表に当たったものだけ
+    max_items: 60
+
+  # ---- 法令・制度 ----
+  - id: egov_pcm
+    name: パブリック・コメント（意見募集）
+    group: 法令・制度
+    url: https://public-comment.e-gov.go.jp/pcm/list
+    type: auto
+    dates: optional
+    require_match: true
+    max_items: 100
+
+  - id: egov_pcm_result
+    name: パブリック・コメント（結果公示）
+    group: 法令・制度
+    url: https://public-comment.e-gov.go.jp/pcm/1050
+    type: auto
+    dates: optional
+    require_match: true
+    bonus: 1              # 結果公示＝決まったとき
+    max_items: 100
+
+  - id: nta
+    name: 国税庁
+    group: 法令・制度
+    url: https://www.nta.go.jp/information/news/index.htm
+    type: html
+    dates: required
+    require_match: true
+    keywords:
+      - "改正: 中"
+      - "税理士試験: 中"
+    exclude: ["酒類"]
+    max_items: 40
+
+  - id: kanpo
+    name: 官報（目次）
+    group: 法令・制度
+    url: https://www.kanpo.go.jp/
+    type: html
+    dates: optional
+    follow: "本紙|目次"
+    require_match: true
+    keywords:
+      - "試験: 中"
+    max_items: 200
+
+  # ---- 資格の実施団体 ----
+  - id: retio
+    name: 不動産適正取引推進機構（宅建）
+    group: 実施団体
+    url: https://www.retio.or.jp/news
+    type: auto
+    dates: required
+    base_score: 1
+    bonus: 1
+    keywords: ["宅建試験: 高"]
+    max_items: 20
+
+  - id: jafp
+    name: 日本FP協会
+    group: 実施団体
+    url: https://www.jafp.or.jp/info/exam.shtml
+    type: auto
+    dates: required
+    base_score: 1
+    bonus: 1
+    keywords: ["FP技能検定: 高"]
+    max_items: 20
+
+  - id: kentei
+    name: 日本商工会議所（検定）
+    group: 実施団体
+    url: https://www.kentei.ne.jp/news
+    type: auto
+    dates: required
+    require_match: true
+    bonus: 1
+    max_items: 30
+
+  - id: anta
+    name: 全国旅行業協会
+    group: 実施団体
+    url: https://www.anta.or.jp/news/index.html
+    type: auto
+    dates: required
+    require_match: true
+    bonus: 1
+    keywords: ["旅行業務取扱管理者試験: 高", "旅程管理: 低"]
+    max_items: 20
+
+  - id: exam
+    name: 安全衛生技術試験協会
+    group: 実施団体
+    url: https://www.exam.or.jp/headquarters/
+    type: auto
+    dates: required
+    require_match: true
+    bonus: 1
+    keywords: ["衛生管理者: 高", "ボイラー: 低"]
+    max_items: 30
+
+  - id: jctc
+    name: 全国建設研修センター
+    group: 実施団体
+    url: https://www.jctc.jp/news/
+    type: auto
+    dates: required
+    require_match: true
+    bonus: 1
+    keywords: ["土木施工管理: 高"]
+    max_items: 30
+
+  - id: shiken
+    name: 電気技術者試験センター
+    group: 実施団体
+    url: https://www.shiken.or.jp/ecee-overview/news/list.html
+    type: auto
+    dates: optional
+    base_score: 1
+    bonus: 1
+    keywords: ["電気工事士: 高", "電気主任技術者: 中"]
+    max_items: 30
+
+# 法令の施行日の見張り（e-Gov法令検索の更新法令一覧）
+laws:
+  enabled: true
+  api: https://laws.e-gov.go.jp/api/1/updatelawlists/{date}   # {date} = yyyyMMdd
+  fallback_page: https://laws.e-gov.go.jp/update/
+  catch_up_days: 14        # 止まっていた日数分さかのぼる上限
+  remind_days: [90, 30]    # 施行の何日前に知らせるか（3か月前・1か月前）

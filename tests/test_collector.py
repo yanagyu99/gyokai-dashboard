@@ -1,0 +1,240 @@
+"""見本のHTML・RSS・XMLで、拾い方と点数付けを確かめる。実サイトには接続しない。"""
+from datetime import date
+from pathlib import Path
+
+from collector import extract, laws
+from collector.dates import find_date
+from collector.score import is_excluded, load_rules, score_text
+
+CONFIG = Path(__file__).resolve().parent.parent / "config"
+RULES = load_rules(CONFIG)
+
+
+# ---------------------------------------------------------------- 日付
+def test_dates():
+    assert find_date("2026.11.17 公開") == date(2026, 11, 17)
+    assert find_date("令和8年7月1日 令和8年度(第76回)税理士試験") == date(2026, 7, 1)
+    assert find_date("令和元年5月1日") == date(2019, 5, 1)
+    assert find_date("２０２６年１１月２７日") == date(2026, 11, 27)
+    assert find_date("2026/11/19") == date(2026, 11, 19)
+    # 公開日が先、見出し中の開催日が後 → 先に出てきた方
+    assert find_date("2026.11.17 公開 「2026年12月15日 林 和弘氏」") == date(2026, 11, 17)
+    assert find_date("令和8年度の試験") is None
+
+
+# ---------------------------------------------------------------- HTML
+LI_HTML = """
+<html><body><nav><a href="/">トップ</a><a href="/about/">協会について</a></nav>
+<ul class="list">
+ <li><span>2026.11.17 公開</span><a href="/seminar/20261215/">2026年12月15日 林 和弘氏：出版はどこから来て、どこへ向かうのか</a></li>
+ <li><span>2026.11.06 公開</span><a href="/seminar/20261202/">2026年12月2日 年忘れ、電子出版放談会 2026</a></li>
+</ul>
+<p><a href="/seminar/">一覧へ</a></p></body></html>"""
+
+
+def test_li_with_dates():
+    es = extract.parse_html(LI_HTML, "https://www.jepa.or.jp/seminar/")
+    assert [e.date for e in es] == [date(2026, 11, 17), date(2026, 11, 6)]
+    assert es[0].url == "https://www.jepa.or.jp/seminar/20261215/"
+    assert es[0].title.startswith("2026年12月15日 林 和弘氏")
+
+
+NTA_HTML = """
+<ul><li>令和8年7月1日 <a href="/taxes/zeirishi/r08.pdf">令和8年度(第76回)税理士試験申込者数(PDF/53KB)</a></li>
+<li>令和8年7月27日 <a href="/sake/hojo.htm">【酒類事業者向け】「酒類業振興支援事業費補助金」の募集の開始</a></li>
+<li>令和8年6月30日 <a href="/nencho.htm">令和8年分年末調整のための各種様式</a></li></ul>"""
+
+
+def test_japanese_era_list():
+    es = extract.parse_html(NTA_HTML, "https://www.nta.go.jp/information/news/index.htm")
+    assert len(es) == 3
+    assert es[0].date == date(2026, 7, 1)
+
+
+DL_HTML = """<dl class="news">
+<dt>2026/11/19</dt><dd><a href="/exam/kenshu/teiki_annai.html">定期研修（第3期）の受講受付予定（大阪・東京・オンライン会場）</a></dd>
+<dt>2026/07/16</dt><dd><a href="/exam/shiken/annai.html">国内旅行業務取扱管理者試験の受験案内（受付終了）</a></dd>
+</dl>"""
+
+
+def test_dt_dd_pairs():
+    es = extract.parse_html(DL_HTML, "https://www.anta.or.jp/news/index.html")
+    assert [e.date for e in es] == [date(2026, 11, 19), date(2026, 7, 16)]
+
+
+TABLE_HTML = """<table>
+<tr><td>2026.11.20</td><td>[技術検定]</td><td><a href="/x.pdf">令和８年度　２級管工事施工管理技術検定「第一次検定（後期）」 正答肢の訂正について</a></td></tr>
+<tr><td>2026.11.16</td><td>[図書出版]</td><td><a href="/news/133848/">詳細</a> 監理技術者必携（令和８年版）販売終了について</td></tr>
+</table>"""
+
+
+def test_table_rows_and_generic_link_text():
+    es = extract.parse_html(TABLE_HTML, "https://www.jctc.jp/news/")
+    assert len(es) == 2
+    # リンクの文字が「詳細」だけのときは、行の文字から日付を除いたものを見出しにする
+    assert "監理技術者必携" in es[1].title and "2026" not in es[1].title
+
+
+NODATE_HTML = """<header><a href="/">トップ</a><a href="/about/">書協について</a></header>
+<div class="news"><ul>
+<li><a href="/publication/contract.html#pdf1">出版契約書ヒナ型2026年版公開しました</a></li>
+<li><a href="/zohon/zohon-winning.html">第59回造本装幀コンクールの受賞作品が発表されました。</a></li>
+</ul></div>"""
+
+
+def test_optional_dates_keep_long_links_only():
+    es = extract.parse_html(NODATE_HTML, "https://www.jbpa.or.jp/", dates="optional", min_title_length=12)
+    titles = [e.title for e in es]
+    assert titles == ["出版契約書ヒナ型2026年版公開しました", "第59回造本装幀コンクールの受賞作品が発表されました。"]
+    assert es[0].url == "https://www.jbpa.or.jp/publication/contract.html"   # #以降は外す
+
+
+# ---------------------------------------------------------------- RSS
+RSS = """<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>
+<item><title>書協が日販GHDに再質問状 米AI企業への書籍販売で</title><link>https://www.shinbunka.co.jp/archives/14913</link>
+<pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate><description>&lt;p&gt;本文の冒頭&lt;/p&gt;</description></item>
+<item><title>【人事】飛鳥新社、谷澤伸幸取締役が常務に</title><link>https://www.shinbunka.co.jp/archives/14910</link>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0900</pubDate></item></channel></rss>"""
+
+ATOM = """<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom">
+<entry><title>【イベント】著作権入門セミナー（オンライン）</title><link href="https://current.ndl.go.jp/car/1"/>
+<updated>2026-11-27T10:00:00+09:00</updated></entry></feed>"""
+
+
+def test_rss_and_atom():
+    es = extract.parse_feed(RSS)
+    assert es[0].date == date(2026, 11, 26) and es[0].summary == "本文の冒頭"
+    a = extract.parse_feed(ATOM)
+    assert a[0].url == "https://current.ndl.go.jp/car/1" and a[0].date == date(2026, 11, 27)
+    assert extract.looks_like_feed(RSS) and extract.looks_like_feed(ATOM)
+
+
+def test_feed_link_discovery():
+    html = '<head><link rel="alternate" type="application/rss+xml" href="/feed/"></head><body><a href="/pcm/rss">RSS</a></body>'
+    assert extract.find_feed_links(html, "https://example.jp/x/") == ["https://example.jp/feed/", "https://example.jp/pcm/rss"]
+
+
+# ---------------------------------------------------------------- 点数・除外
+SRC = {"id": "t", "name": "t", "base_score": 1}
+
+
+def test_scoring():
+    s, labels, m = score_text("2級・3級FP技能検定CBT試験 2026年度以降の変更点のご案内", RULES, SRC)
+    assert m and s >= 3 and labels[0] in ("FP（2級・3級）", "試験制度の変更（全資格共通）")
+    s, labels, m = score_text("書協が日販GHDに再質問状 米AI企業への書籍販売で", RULES, SRC)
+    assert not m and s == 1          # 業界記事は base_score で残る
+    s, labels, m = score_text("第三種電気主任技術者試験のＣＢＴ方式への移行について", RULES, SRC)
+    assert m  # 「第三種電気主任技術者」
+    # 英字の短い語は単語単位（SPIRIT には当てない）
+    assert not score_text("SPIRIT of books", RULES, {"id": "x", "name": "x"})[2]
+    assert score_text("SPI 2028年版", RULES, {"id": "x", "name": "x"})[2]
+
+
+def test_source_keywords_and_bonus():
+    src = {"id": "anta", "name": "anta", "require_match": True, "bonus": 1,
+           "keywords": ["旅行業務取扱管理者試験: 高", "旅程管理: 低"]}
+    s, labels, m = score_text("国内旅行業務取扱管理者試験の受験案内", RULES, src)
+    assert m and s >= 4
+    s, labels, m = score_text("試験の合格証書の送付について", RULES, src)
+    assert not m
+
+
+def test_exclusion():
+    settings = {"exclude": ["【人事】", "人事異動"]}
+    assert is_excluded("【人事】三省堂書店、新取締役に菊池晋氏", {}, settings)
+    assert is_excluded("【酒類事業者向け】補助金", {"exclude": ["酒類"]}, settings)
+    assert not is_excluded("書協が日販GHDに再質問状", {}, settings)
+
+
+# ---------------------------------------------------------------- 法令
+LAW_XML = """<?xml version="1.0" encoding="UTF-8"?><DataRoot><Result><Code>0</Code><Message/></Result>
+<ApplData><Date>20261127</Date>
+<LawNameListInfo><LawTypeName>法律</LawTypeName><LawNo>昭和二十二年法律第四十九号</LawNo><LawName>労働基準法</LawName>
+<PromulgationDate>19470407</PromulgationDate><AmendName>労働基準法の一部を改正する法律</AmendName><AmendNo>令和八年法律第五十号</AmendNo>
+<AmendPromulgationDate>20261127</AmendPromulgationDate><EnforcementDate>20270401</EnforcementDate><EnforcementComment/>
+<LawId>322AC0000000049</LawId><LawUrl>https://laws.e-gov.go.jp/law/322AC0000000049</LawUrl></LawNameListInfo>
+<LawNameListInfo><LawTypeName>法律</LawTypeName><LawName>道路交通法</LawName><EnforcementDate>20270101</EnforcementDate><LawId>335AC0000000105</LawId></LawNameListInfo>
+<LawNameListInfo><LawTypeName>法律</LawTypeName><LawName>旅行業法</LawName><AmendNo>令和八年法律第六十号</AmendNo><EnforcementDate/>
+<EnforcementComment>公布の日から起算して一年を超えない範囲内において政令で定める日</EnforcementComment><LawId>327AC0000000239</LawId></LawNameListInfo>
+</ApplData></DataRoot>"""
+
+
+def test_law_updates_and_reminders():
+    watch = laws.load_watchlist(CONFIG)
+    rows = laws.parse_update_xml(LAW_XML)
+    assert len(rows) == 3
+    store: dict = {}
+    today = date(2026, 11, 27)
+    ev = laws.record_updates(store, rows, watch, today)
+    assert [e["law_event"] for e in ev] == ["decided", "decided"]     # 道路交通法は見張っていない
+    assert "労働基準法" in ev[0]["title"] and "2027-04-01" in ev[0]["title"]
+    assert "政令で定める日" in ev[1]["title"]
+    # 同じ改正は2回記録しない
+    assert laws.record_updates(store, rows, watch, today) == []
+    # 3か月前（2027-01-01 は残り90日）
+    assert [e["law_event"] for e in laws.due_reminders(store, date(2027, 1, 1))] == ["d90"]
+    assert laws.due_reminders(store, date(2027, 1, 2)) == []         # 1回だけ
+    assert [e["law_event"] for e in laws.due_reminders(store, date(2027, 3, 2))] == ["d30"]
+    assert laws.due_reminders(store, date(2027, 4, 2)) == []         # 施行後は出さない
+
+
+def test_reminder_skips_90_when_found_late():
+    watch = laws.load_watchlist(CONFIG)
+    store: dict = {}
+    rows = [{"LawName": "消費税法", "EnforcementDate": "20270101", "LawId": "x"}]
+    laws.record_updates(store, rows, watch, date(2026, 12, 10))      # 残り22日で見つかった
+    assert [e["law_event"] for e in laws.due_reminders(store, date(2026, 12, 10))] == ["d30"]
+
+
+def test_update_page_fallback():
+    text = ("地方税法(昭和二十五年法律第二百二十六号) 令和9年05月01日施行 令和8年07月06日更新 "
+            "地方税法(昭和二十五年法律第二百二十六号) 公布の日から起算して三年を超えない範囲内において政令で定める日 令和8年07月06日更新")
+    rows = laws.parse_update_page(text)
+    assert rows[0]["LawName"] == "地方税法" and rows[0]["EnforcementDate"] == "20270501"
+    assert rows[1]["EnforcementDate"] == "" and "政令で定める日" in rows[1]["EnforcementComment"]
+
+
+def test_dates_to_check():
+    assert laws.dates_to_check({}, date(2026, 11, 30), 14) == [date(2026, 11, 29), date(2026, 11, 30)]
+    st = {"laws_checked_until": "2026-10-01"}
+    assert len(laws.dates_to_check(st, date(2026, 11, 30), 14)) == 15
+
+
+# ---------------------------------------------------------------- 通しの動き（実サイトの代わりに見本を返す）
+def test_main_end_to_end(tmp_path, monkeypatch):
+    import collector.main as m
+    pages = {
+        "https://www.shinbunka.co.jp/cat/newsflash/feed": RSS,
+        "https://www.jbpa.or.jp/": NODATE_HTML,
+        "https://www.anta.or.jp/news/index.html": DL_HTML,
+    }
+
+    def fake_get(self, url):
+        if "updatelawlists" in url:
+            return LAW_XML, url
+        if url in pages:
+            return pages[url], url
+        raise m.requests.ConnectionError("offline")
+
+    monkeypatch.setattr(m.Fetcher, "get", fake_get)
+    monkeypatch.setattr(m, "DATA", tmp_path)
+    assert m.main(["--today", "2026-11-27", "--only", "shinbunka,jbpa,anta,laws"]) == 0
+    import json
+    items = json.loads((tmp_path / "items.json").read_text(encoding="utf-8"))
+    titles = [it["title"] for it in items]
+    assert not any("【人事】" in t for t in titles)                       # 人事は除外
+    assert any("再質問状" in t for t in titles)                            # 業界記事は残る
+    assert any("国内旅行業務取扱管理者試験" in t for t in titles)
+    assert not any("定期研修" in t for t in titles)                        # require_match で対象外
+    assert all(it["baseline"] for it in items if it["source"] != "laws")   # 初回は新着扱いしない
+    law_items = [it for it in items if it["source"] == "laws"]
+    assert len(law_items) == 2 and all(it["important"] for it in law_items)
+    log = json.loads((tmp_path / "runlog.json").read_text(encoding="utf-8"))
+    assert log["sources"]["shinbunka"]["how"].startswith("RSS")
+    # 2日目：同じ内容なら新規0、新しい記事だけが baseline=False で足される
+    pages["https://www.jbpa.or.jp/"] = NODATE_HTML.replace(
+        "</ul>", '<li><a href="/new.html">出版契約書ヒナ型の新しい解説を公開しました</a></li></ul>')
+    assert m.main(["--today", "2026-11-28", "--only", "shinbunka,jbpa,anta"]) == 0
+    items2 = json.loads((tmp_path / "items.json").read_text(encoding="utf-8"))
+    new = [it for it in items2 if it["first_seen"] == "2026-11-28"]
+    assert [it["title"] for it in new] == ["出版契約書ヒナ型の新しい解説を公開しました"] and not new[0]["baseline"]
