@@ -206,7 +206,7 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     pages = {
         "https://www.shinbunka.co.jp/cat/newsflash/feed": RSS,
         "https://www.jbpa.or.jp/": NODATE_HTML,
-        "https://www.anta.or.jp/news/index.html": DL_HTML,
+        "https://www.anta.or.jp/": DL_HTML,
     }
 
     def fake_get(self, url):
@@ -238,3 +238,17 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     items2 = json.loads((tmp_path / "items.json").read_text(encoding="utf-8"))
     new = [it for it in items2 if it["first_seen"] == "2026-11-28"]
     assert [it["title"] for it in new] == ["出版契約書ヒナ型の新しい解説を公開しました"] and not new[0]["baseline"]
+
+
+def test_title_cleanup_and_dedupe():
+    html = """<ul>
+<li><a href="/pr/1">2026.11.09 JEPA茶話会ゼミ連続講座 第3回「出版実務とアクセシビリティ」を開催</a></li>
+<li><a href="/x/1">技術検定 令和８年度 ２級管工事施工管理技術検定 正答肢の訂正について</a> 2026.11.20</li>
+<li><a href="/x/2">令和８年度 ２級管工事施工管理技術検定 正答肢の訂正について</a> 2026.11.20</li>
+<li><a href="/s/1">2026年12月15日 林 和弘氏：出版はどこから来て、どこへ向かうのか ――電子出版40年とAIが変える知識創造の仕組み 17世紀、印刷技術と学術ジャーナルの成立は、科学者の知識共有を支え、近代科学の発展に重要な役割を果たした。</a></li>
+</ul>"""
+    es = extract.parse_html(html, "https://example.jp/")
+    assert es[0].title.startswith("JEPA茶話会") and es[0].date == date(2026, 11, 9)
+    assert len([e for e in es if "管工事" in e.title]) == 1          # ほぼ同じ見出しは1件に
+    long = [e for e in es if "林 和弘" in e.title][0]
+    assert len(long.title) <= 101 and long.title.endswith("…")
