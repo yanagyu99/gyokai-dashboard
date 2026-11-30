@@ -148,7 +148,7 @@ def run_laws(cfg: dict, fetch: Fetcher, store: dict, today: date, log: dict) -> 
             got = lawmod.parse_update_xml(text)
             rows += got
             checked.append(d)
-        except requests.RequestException as e:
+        except Exception as e:
             errors.append(f"{d}: {e.__class__.__name__}")
     method = "API"
     if not checked and lc.get("fallback_page"):
