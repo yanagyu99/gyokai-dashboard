@@ -148,6 +148,11 @@ def run_laws(cfg: dict, fetch: Fetcher, store: dict, today: date, log: dict) -> 
             got = lawmod.parse_update_xml(text)
             rows += got
             checked.append(d)
+        except requests.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                checked.append(d)          # その日は更新なし
+            else:
+                errors.append(f"{d}: HTTP {e.response.status_code if e.response is not None else '?'}")
         except Exception as e:
             errors.append(f"{d}: {e.__class__.__name__}")
     method = "API"
@@ -208,15 +213,22 @@ def main(argv=None) -> int:
     for src, entries, how, err, sec in results:
         baseline = src["id"] not in known_sources
         kept = dropped_excluded = dropped_unmatched = 0
+        samples: list[str] = []
         for e in entries:
             title = e.title
             if is_excluded(title, src, settings):
                 dropped_excluded += 1
+                if len(samples) < 6:
+                    samples.append(f"除外  {title}")
                 continue
             score, labels, matched = score_text(f"{title} {e.summary}", rules, src)
             if src.get("require_match") and not matched:
                 dropped_unmatched += 1
+                if len(samples) < 6:
+                    samples.append(f"対象外 {e.date or '日付なし'} {title}")
                 continue
+            if len(samples) < 6:
+                samples.append(f"[{score:.1f}] {e.date or '日付なし'} {title}" + (f" ｜{'・'.join(labels)}" if labels else ""))
             it = make_item(src, title, e.url, e.date, today, score, labels, baseline)
             if it["id"] in known:
                 continue
@@ -227,6 +239,7 @@ def main(argv=None) -> int:
             "name": src["name"], "how": how, "found": len(entries), "new": kept,
             "excluded": dropped_excluded, "unmatched": dropped_unmatched,
             "error": err, "sec": round(sec, 1), "baseline": baseline and kept > 0,
+            "samples": samples,
         }
 
     law_src = {"id": "laws", "name": "法令の改正（e-Gov）", "group": "法令・制度", "kind": "law"}
@@ -246,15 +259,17 @@ def main(argv=None) -> int:
     items = [it for it in items + new_items if it["first_seen"] >= cutoff]
     items.sort(key=lambda it: (it["first_seen"], it.get("date") or "", it["score"]), reverse=True)
 
-    print_summary(log, new_items)
+    print_summary(log, new_items, show_samples=args.dry_run)
     if not args.dry_run:
         save_json(DATA / "items.json", items)
         save_json(DATA / "laws.json", store)
+        for s in log["sources"].values():
+            s.pop("samples", None)
         save_json(DATA / "runlog.json", log)
     return 0
 
 
-def print_summary(log: dict, new_items: list[dict]) -> None:
+def print_summary(log: dict, new_items: list[dict], show_samples: bool = False) -> None:
     print(f"== 収集 {log['run_at']} ==")
     for sid, s in log["sources"].items():
         mark = "×" if s["error"] else ("△" if s["found"] == 0 else "○")
@@ -269,6 +284,9 @@ def print_summary(log: dict, new_items: list[dict]) -> None:
         if s["baseline"]:
             line += " ※初回のため新着扱いしない"
         print(line)
+        if show_samples:
+            for smp in s.get("samples", []):
+                print(f"      {smp}")
     if "laws" in log:
         l = log["laws"]
         print(f"法令: {l['method']} 更新{l['rows']}件 通知{l['events']}件 {'エラー: ' + '; '.join(l['errors']) if l['errors'] else ''}")
