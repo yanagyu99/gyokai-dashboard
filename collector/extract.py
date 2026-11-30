@@ -73,8 +73,9 @@ def parse_feed(xml_text: str | bytes, base_url: str = "") -> list[Entry]:
                 d = find_date(raw.replace("T", " "))
             if d:
                 break
-        summary = BeautifulSoup(fields.get("description", fields.get("summary", "")), "html.parser").get_text(" ", strip=True)
-        entries.append(Entry(title=title, url=urljoin(base_url, link), date=d, summary=summary[:300]))
+        body = fields.get("encoded") or fields.get("description") or fields.get("summary") or fields.get("content", "")
+        summary = BeautifulSoup(body, "html.parser").get_text(" ", strip=True)
+        entries.append(Entry(title=title, url=urljoin(base_url, link), date=d, summary=summary[:1500]))
     return entries
 
 
@@ -132,14 +133,37 @@ def _merge(*nodes: Tag) -> _Merged:
     return _Merged(*nodes)
 
 
-def _clean_title(anchor_text: str, row_text: str) -> str:
+MAX_TITLE = 100
+_LEADING_DATE = re.compile(r"^\s*(20\d{2}[./\-年]\s*\d{1,2}[./\-月]\s*\d{1,2}日?|(令和|平成)(元|\d{1,2})年\d{1,2}月\d{1,2}日)\s*")
+
+
+def _clean_title(anchor_text: str, row_text: str, row_date: date | None = None) -> str:
     title = anchor_text
     if len(title) < 6 or GENERIC_LINK_TEXT.match(title):
         title = strip_dates(row_text)
     title = re.sub(r"\s+", " ", title).strip()
     title = re.sub(r"^(NEW|New|new|新着|更新)\s*", "", title)
     title = re.sub(r"\s*(NEW|New|new)$", "", title)
-    return title.strip(" 　|")
+    # 先頭の日付が掲載日と同じなら（「2026.11.09 …」）日付欄と重なるので外す。
+    # 開催日など掲載日と違う日付は、見出しの一部として残す
+    m = _LEADING_DATE.match(title)
+    if m and row_date is not None and find_date(m.group(0)) == row_date:
+        title = title[m.end():]
+    title = title.strip(" 　|")
+    # 見出しに紹介文までつながっている場合（カード型の一覧）は長さで切る
+    if len(title) > MAX_TITLE:
+        title = title[:MAX_TITLE].rstrip() + "…"
+    return title
+
+
+def _is_duplicate(title: str, titles: list[str]) -> bool:
+    """同じソース内で、ほぼ同じ見出し（片方がもう片方を含む）を重複とみなす。"""
+    core = title.rstrip("…")
+    for t in titles:
+        other = t.rstrip("…")
+        if core == other or (min(len(core), len(other)) >= 15 and (core in other or other in core)):
+            return True
+    return False
 
 
 def parse_html(html: str, base_url: str, *, dates: str = "required", scope: str | None = None,
@@ -152,6 +176,7 @@ def parse_html(html: str, base_url: str, *, dates: str = "required", scope: str 
         roots = [soup]
     entries: list[Entry] = []
     seen: set[str] = set()
+    titles: list[str] = []
     for root in roots:
         for a in root.find_all("a", href=True):
             href = a["href"].strip()
@@ -164,13 +189,14 @@ def parse_html(html: str, base_url: str, *, dates: str = "required", scope: str 
             d = find_date(row_text) if row is not None else None
             if dates == "required" and d is None:
                 continue
-            title = _clean_title(anchor_text, row_text)
+            title = _clean_title(anchor_text, row_text, d)
             if len(title) < min_title_length or GENERIC_LINK_TEXT.match(title):
                 continue
             key = url + "|" + title
-            if key in seen:
+            if key in seen or _is_duplicate(title, titles):
                 continue
             seen.add(key)
+            titles.append(title)
             entries.append(Entry(title=title, url=url, date=d))
             if len(entries) >= max_items:
                 return entries

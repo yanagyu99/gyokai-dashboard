@@ -113,7 +113,8 @@ def item_id(source_id: str, url: str, title: str) -> str:
 
 
 def make_item(src: dict, title: str, url: str, published: date | None, today: date,
-              score: float, labels: list[str], baseline: bool, extra: dict | None = None) -> dict:
+              score: float, labels: list[str], baseline: bool, extra: dict | None = None,
+              summary: str = "") -> dict:
     it = {
         "id": item_id(src["id"], url, title),
         "source": src["id"],
@@ -128,6 +129,7 @@ def make_item(src: dict, title: str, url: str, published: date | None, today: da
         "important": score >= IMPORTANT_AT,
         "labels": labels,
         "baseline": baseline,     # 初回取得時に既にあった記事（新着扱いしない）
+        "summary": summary[:1500] if src.get("kind") == "issue" else summary[:200],
     }
     if extra:
         it.update(extra)
@@ -229,7 +231,7 @@ def main(argv=None) -> int:
                 continue
             if len(samples) < 6:
                 samples.append(f"[{score:.1f}] {e.date or '日付なし'} {title}" + (f" ｜{'・'.join(labels)}" if labels else ""))
-            it = make_item(src, title, e.url, e.date, today, score, labels, baseline)
+            it = make_item(src, title, e.url, e.date, today, score, labels, baseline, summary=e.summary)
             if it["id"] in known:
                 continue
             known.add(it["id"])
