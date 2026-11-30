@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-30",
+ "run_at": "2026-12-01",
  "sources": {
   "shinbunka": {
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 0,
+   "new": 1,
    "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.7,
+   "sec": 0.6,
    "baseline": false
   },
   "shinbunka_headline": {
@@ -20,7 +20,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 0.7,
+   "sec": 1.5,
    "baseline": false
   },
   "jbpa": {
@@ -42,7 +42,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.3,
+   "sec": 1.1,
    "baseline": false
   },
   "jepa_news": {
@@ -62,9 +62,9 @@
    "found": 20,
    "new": 0,
    "excluded": 0,
-   "unmatched": 16,
+   "unmatched": 17,
    "error": null,
-   "sec": 1.0,
+   "sec": 1.2,
    "baseline": false
   },
   "egov_pcm": {
@@ -75,7 +75,7 @@
    "excluded": 0,
    "unmatched": 3,
    "error": null,
-   "sec": 0.4,
+   "sec": 0.5,
    "baseline": false
   },
   "egov_pcm_result": {
@@ -86,7 +86,7 @@
    "excluded": 0,
    "unmatched": 14,
    "error": null,
-   "sec": 1.2,
+   "sec": 0.9,
    "baseline": false
   },
   "nta": {
@@ -97,7 +97,7 @@
    "excluded": 5,
    "unmatched": 22,
    "error": null,
-   "sec": 0.5,
+   "sec": 0.7,
    "baseline": false
   },
   "kanpo": {
@@ -108,7 +108,7 @@
    "excluded": 0,
    "unmatched": 80,
    "error": null,
-   "sec": 1.7,
+   "sec": 2.6,
    "baseline": false
   },
   "retio": {
@@ -130,7 +130,7 @@
    "excluded": 0,
    "unmatched": 2,
    "error": null,
-   "sec": 0.5,
+   "sec": 0.6,
    "baseline": false
   },
   "kentei": {
@@ -138,10 +138,10 @@
    "how": "RSS（ページ内で発見）https://www.kentei.ne.jp/feed",
    "found": 10,
    "new": 0,
-   "excluded": 5,
-   "unmatched": 1,
+   "excluded": 4,
+   "unmatched": 2,
    "error": null,
-   "sec": 0.8,
+   "sec": 0.9,
    "baseline": false
   },
   "anta": {
@@ -152,7 +152,7 @@
    "excluded": 0,
    "unmatched": 9,
    "error": null,
-   "sec": 2.2,
+   "sec": 1.8,
    "baseline": false
   },
   "exam": {
@@ -163,7 +163,7 @@
    "excluded": 0,
    "unmatched": 14,
    "error": null,
-   "sec": 1.8,
+   "sec": 2.3,
    "baseline": false
   },
   "jctc": {
@@ -174,7 +174,7 @@
    "excluded": 0,
    "unmatched": 10,
    "error": null,
-   "sec": 0.6,
+   "sec": 1.0,
    "baseline": false
   },
   "shiken": {
@@ -185,15 +185,15 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.4,
+   "sec": 1.8,
    "baseline": false
   }
  },
  "laws": {
-  "method": "更新ページ（予備）",
-  "rows": 7,
-  "events": 0,
+  "method": "API",
+  "rows": 57,
+  "events": 6,
   "errors": [],
-  "sec": 0.5
+  "sec": 0.4
  }
 }
