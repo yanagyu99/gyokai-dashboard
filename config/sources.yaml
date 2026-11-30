@@ -143,7 +143,7 @@ sources:
   - id: retio
     name: 不動産適正取引推進機構（宅建）
     group: 実施団体
-    url: https://www.retio.or.jp/news
+    url: https://www.retio.or.jp/          # /news は古い記事しか出なかったのでトップの新着情報から
     type: auto
     dates: required
     base_score: 1
@@ -154,12 +154,12 @@ sources:
   - id: jafp
     name: 日本FP協会
     group: 実施団体
-    url: https://www.jafp.or.jp/info/exam.shtml
+    url: https://www.jafp.or.jp/           # 試験情報ページは件数が少ないのでトップの新着情報から
     type: auto
     dates: required
-    base_score: 1
+    require_match: true
     bonus: 1
-    keywords: ["FP技能検定: 高"]
+    keywords: ["FP技能検定: 高", "CBT: 中"]
     max_items: 20
 
   - id: kentei
@@ -175,7 +175,7 @@ sources:
   - id: anta
     name: 全国旅行業協会
     group: 実施団体
-    url: https://www.anta.or.jp/news/index.html
+    url: https://www.anta.or.jp/           # /news は協会のお知らせだけで試験の告知がないのでトップから
     type: auto
     dates: required
     require_match: true
@@ -191,7 +191,7 @@ sources:
     dates: required
     require_match: true
     bonus: 1
-    keywords: ["衛生管理者: 高", "ボイラー: 低"]
+    keywords: ["衛生管理者: 高", "ボイラー: 低", "免許試験: 中"]
     max_items: 30
 
   - id: jctc
@@ -210,7 +210,7 @@ sources:
     group: 実施団体
     url: https://www.shiken.or.jp/ecee-overview/news/list.html
     type: auto
-    dates: optional
+    dates: required     # 日付なしで拾うとメニューのリンクが混ざるため
     base_score: 1
     bonus: 1
     keywords: ["電気工事士: 高", "電気主任技術者: 中"]
