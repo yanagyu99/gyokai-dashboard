@@ -170,6 +170,7 @@ sources:
     dates: required
     require_match: true
     bonus: 1
+    exclude: ["PC検定", "応援メッセージ"]   # 重み表にない検定の告知・読み物
     max_items: 30
 
   - id: anta
@@ -210,7 +211,8 @@ sources:
     group: 実施団体
     url: https://www.shiken.or.jp/ecee-overview/news/list.html
     type: auto
-    dates: required     # 日付なしで拾うとメニューのリンクが混ざるため
+    dates: optional     # 一覧に日付が読み取れる形で出ていないため、差分で新着を判定
+    min_title_length: 20   # 短いメニューのリンク（「第三種電気主任技術者試験」など）を拾わない
     base_score: 1
     bonus: 1
     keywords: ["電気工事士: 高", "電気主任技術者: 中"]
