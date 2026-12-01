@@ -44,6 +44,192 @@
     "decided",
     "d30"
    ]
+  },
+  "租税特別措置法||20270101": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2027-01-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided",
+    "d90"
+   ]
+  },
+  "厚生年金保険法||20261201": {
+   "law_name": "厚生年金保険法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2026-12-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "年金・社会保険・労働法",
+   "weight": "中",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided",
+    "d30"
+   ]
+  },
+  "所得税法||20261201": {
+   "law_name": "所得税法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2026-12-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided",
+    "d30"
+   ]
+  },
+  "租税特別措置法||20261201": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2026-12-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided",
+    "d30"
+   ]
+  },
+  "租税特別措置法||20270520": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2027-05-20",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||次号に掲げる規定の施行の日の属する年の翌年の一月一日": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": null,
+   "enforcement_comment": "次号に掲げる規定の施行の日の属する年の翌年の一月一日",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||20280401": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2028-04-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": null,
+   "enforcement_comment": "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||20261120": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2026-11-20",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": null,
+   "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||20261124": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2026-11-24",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||20300101": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": "2030-01-01",
+   "enforcement_comment": "",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
+  },
+  "租税特別措置法||公布の日から起算して一年を超えない範囲内において政令で定める日": {
+   "law_name": "租税特別措置法",
+   "amend_name": "",
+   "promulgation": "2026-12-01",
+   "enforcement_date": null,
+   "enforcement_comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+   "url": "https://laws.e-gov.go.jp/",
+   "theme": "税制改正",
+   "weight": "高",
+   "first_seen": "2026-12-01",
+   "notified": [
+    "decided"
+   ]
   }
  },
  "laws_checked_until": "2026-12-01"

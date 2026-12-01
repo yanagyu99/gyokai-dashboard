@@ -5,11 +5,11 @@
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 1,
+   "new": 3,
    "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.6,
+   "sec": 0.7,
    "baseline": false
   },
   "shinbunka_headline": {
@@ -20,7 +20,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.5,
+   "sec": 1.8,
    "baseline": false
   },
   "jbpa": {
@@ -37,8 +37,8 @@
   "jepa_seminar": {
    "name": "JEPA セミナー",
    "how": "ページ解析",
-   "found": 12,
-   "new": 0,
+   "found": 11,
+   "new": 1,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
@@ -53,7 +53,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.0,
+   "sec": 1.1,
    "baseline": false
   },
   "ndl_ca": {
@@ -62,7 +62,7 @@
    "found": 20,
    "new": 0,
    "excluded": 0,
-   "unmatched": 17,
+   "unmatched": 18,
    "error": null,
    "sec": 1.2,
    "baseline": false
@@ -70,21 +70,21 @@
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
-   "found": 6,
-   "new": 0,
+   "found": 5,
+   "new": 1,
    "excluded": 0,
-   "unmatched": 3,
+   "unmatched": 4,
    "error": null,
-   "sec": 0.5,
+   "sec": 1.1,
    "baseline": false
   },
   "egov_pcm_result": {
    "name": "パブリック・コメント（結果公示）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_result.xml",
-   "found": 15,
-   "new": 0,
+   "found": 29,
+   "new": 3,
    "excluded": 0,
-   "unmatched": 14,
+   "unmatched": 25,
    "error": null,
    "sec": 0.9,
    "baseline": false
@@ -94,8 +94,8 @@
    "how": "ページ解析",
    "found": 40,
    "new": 0,
-   "excluded": 5,
-   "unmatched": 22,
+   "excluded": 4,
+   "unmatched": 23,
    "error": null,
    "sec": 0.7,
    "baseline": false
@@ -103,12 +103,12 @@
   "kanpo": {
    "name": "官報（目次）",
    "how": "ページ解析",
-   "found": 85,
-   "new": 0,
+   "found": 89,
+   "new": 4,
    "excluded": 0,
-   "unmatched": 80,
+   "unmatched": 84,
    "error": null,
-   "sec": 2.6,
+   "sec": 1.8,
    "baseline": false
   },
   "retio": {
@@ -119,7 +119,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.6,
+   "sec": 2.4,
    "baseline": false
   },
   "jafp": {
@@ -130,7 +130,7 @@
    "excluded": 0,
    "unmatched": 2,
    "error": null,
-   "sec": 0.6,
+   "sec": 0.5,
    "baseline": false
   },
   "kentei": {
@@ -152,29 +152,29 @@
    "excluded": 0,
    "unmatched": 9,
    "error": null,
-   "sec": 1.8,
+   "sec": 1.7,
    "baseline": false
   },
   "exam": {
    "name": "安全衛生技術試験協会",
    "how": "ページ解析",
    "found": 19,
-   "new": 0,
+   "new": 1,
    "excluded": 0,
    "unmatched": 14,
    "error": null,
-   "sec": 2.3,
+   "sec": 2.4,
    "baseline": false
   },
   "jctc": {
    "name": "全国建設研修センター",
    "how": "ページ解析",
-   "found": 10,
+   "found": 9,
    "new": 0,
    "excluded": 0,
-   "unmatched": 10,
+   "unmatched": 9,
    "error": null,
-   "sec": 1.0,
+   "sec": 1.2,
    "baseline": false
   },
   "shiken": {
@@ -185,15 +185,15 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.8,
+   "sec": 1.7,
    "baseline": false
   }
  },
  "laws": {
-  "method": "API",
-  "rows": 57,
-  "events": 6,
+  "method": "更新ページ（予備）",
+  "rows": 33,
+  "events": 17,
   "errors": [],
-  "sec": 0.4
+  "sec": 0.6
  }
 }
