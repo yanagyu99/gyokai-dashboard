@@ -1,5 +1,25 @@
 [
  {
+  "id": "754ada0397d8e087",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】租税特別措置法（施行：2027-01-01）",
+  "url": "https://laws.e-gov.go.jp/",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-02",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 30
+ },
+ {
   "id": "656a8639bc3bc0f2",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",

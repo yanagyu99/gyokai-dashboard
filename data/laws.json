@@ -57,7 +57,8 @@
    "first_seen": "2026-12-01",
    "notified": [
     "decided",
-    "d90"
+    "d90",
+    "d30"
    ]
   },
   "厚生年金保険法||20261201": {
@@ -232,5 +233,5 @@
    ]
   }
  },
- "laws_checked_until": "2026-12-01"
+ "laws_checked_until": "2026-12-02"
 }
