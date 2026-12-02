@@ -1,5 +1,107 @@
 [
  {
+  "id": "c5ac6654d736cda2",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "金原俊氏：医書デジタル化の 40 年 ――出版からサービス構築への転換 この 40 年間、医書出版の電子化を推進してきましたが、その間、ずっと心がけてきたのは、自らサービスを構築する、と言う事でした。…",
+  "url": "https://www.jepa.or.jp/seminar/20261222/",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-03",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "3ff0857b73c8b79e",
+  "source": "jctc",
+  "source_name": "全国建設研修センター",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "技術検定 令和8年度2級土木施工管理技術検定 「第一次検定・第二次検定（受検者の内、第一次検定）」 「第一次検定（後期）」合格発表について",
+  "url": "https://www.jctc.jp/news_category/technical/",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-03",
+  "score": 4.5,
+  "important": true,
+  "labels": [
+   "土木施工管理技士（1級・2級）"
+  ],
+  "baseline": true,
+  "summary": ""
+ },
+ {
+  "id": "da47f04f4139857e",
+  "source": "ndl_ca",
+  "source_name": "NDL カレントアウェアネス",
+  "group": "業界",
+  "kind": "news",
+  "title": "台湾・教育部、台湾国家図書館等3館が、生成AIを利用できるサービス「『讀』享AI」を開始したことを発表",
+  "url": "https://current.ndl.go.jp/car/288012",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-03",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "著作権・AI"
+  ],
+  "baseline": false,
+  "summary": "2026年11月18日、台湾・教育部は、デジタル平等（digital equity）の実現を目指して推進している「館館有AI」（すべての図書館にAIを）プロジェクトとして、台湾国家図書館等3館が、生成AIを利用できるサービス「『讀』享AI」（Read and Enjoy AI）を開始したことを発表しました。 各館に専用スペースを設置し、本来有料であるハイエンド生成AIツールを無料で体験できるように"
+ },
+ {
+  "id": "90b955bb7dab005e",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "年忘れ、電子出版放談会 2026 毎年恒例の年末企画として、1年の電子出版トレンドを振り返る「年忘れ、電子出版放談会」を今年も開催します。各分野の担当者がそれぞれの視点から、思うままを勝手気ままに語る…",
+  "url": "https://www.jepa.or.jp/sem/20261202/",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-03",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "e0f0704ebe200e2a",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "都市計画法施行規則の規定により登録講習機関の登録事項の変更の届出があった件（国土交通一三九一） 6",
+  "url": "https://www.kanpo.go.jp/20261202/20261202h01840/20261202h018400006f.html",
+  "date": null,
+  "first_seen": "2026-12-03",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "不動産・民法・会社法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "3cc4f18762b2f266",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "令和八年司法試験合格者（司法試験委員会） 32",
+  "url": "https://www.kanpo.go.jp/20261202/20261202g00261/20261202g002610032f.html",
+  "date": null,
+  "first_seen": "2026-12-03",
+  "score": 2.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "754ada0397d8e087",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
