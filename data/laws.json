@@ -1,237 +1,379 @@
 {
- "laws": {
-  "329AC0000000115|令和七年法律第七十四号|20261201": {
-   "law_name": "厚生年金保険法",
-   "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-   "promulgation": "2025-06-20",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://elaws.e-gov.go.jp/document?lawid=329AC0000000115_20261201_507AC0000000074",
+ "version": 2,
+ "acts": {
+  "507AC0000000033": {
+   "title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
+   "num": "令和七年法律第三十三号",
+   "promulgate": "2025-05-14",
+   "dates": [
+    "2027-01-01",
+    "2027-04-01",
+    "2028-04-01",
+    "2030-04-01"
+   ],
+   "comment": "",
+   "laws": [
+    "労働安全衛生法"
+   ],
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/507AC0000000033",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided",
-    "d30"
+    "d30:2027-01-01"
    ]
   },
-  "340AC0000000033|令和八年法律第十二号|20261201": {
-   "law_name": "所得税法",
-   "amend_name": "所得税法等の一部を改正する法律",
-   "promulgation": "2026-03-31",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://elaws.e-gov.go.jp/document?lawid=340AC0000000033_20261201_508AC0000000012",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided",
-    "d30"
-   ]
-  },
-  "332AC0000000026|令和八年法律第十二号|20261201": {
-   "law_name": "租税特別措置法",
-   "amend_name": "所得税法等の一部を改正する法律",
-   "promulgation": "2026-03-31",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://elaws.e-gov.go.jp/document?lawid=332AC0000000026_20261201_508AC0000000012",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided",
-    "d30"
-   ]
-  },
-  "租税特別措置法||20270101": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2027-01-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided",
-    "d90",
-    "d30"
-   ]
-  },
-  "厚生年金保険法||20261201": {
-   "law_name": "厚生年金保険法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
+  "507AC0000000074": {
+   "title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+   "num": "令和七年法律第七十四号",
+   "promulgate": "2025-06-20",
+   "dates": [
+    "2027-10-01",
+    "2028-04-01",
+    "2029-06-19"
+   ],
+   "comment": "",
+   "laws": [
+    "国民年金法"
+   ],
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/507AC0000000074",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided"
+   ]
+  },
+  "508AC0000000031": {
+   "title": "健康保険法等の一部を改正する法律",
+   "num": "令和八年法律第三十一号",
+   "promulgate": "2026-06-05",
+   "dates": [
+    "2027-03-01",
+    "2027-04-01",
+    "2028-06-04"
+   ],
+   "comment": "",
+   "laws": [
+    "健康保険法"
+   ],
+   "theme": "年金・社会保険・労働法",
+   "weight": "中",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000031",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided",
-    "d30"
+    "d90:2027-03-01"
    ]
   },
-  "所得税法||20261201": {
-   "law_name": "所得税法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
+  "506AC0000000026": {
+   "title": "雇用保険法等の一部を改正する法律",
+   "num": "令和六年法律第二十六号",
+   "promulgate": "2024-05-17",
+   "dates": [
+    "2028-10-01"
+   ],
+   "comment": "",
+   "laws": [
+    "雇用保険法"
+   ],
+   "theme": "年金・社会保険・労働法",
+   "weight": "中",
+   "url": "https://laws.e-gov.go.jp/law/506AC0000000026",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided"
+   ]
+  },
+  "508AC0000000012": {
+   "title": "所得税法等の一部を改正する法律",
+   "num": "令和八年法律第十二号",
+   "promulgate": "2026-03-31",
+   "dates": [
+    "2027-01-01",
+    "2027-07-22",
+    "2028-01-01"
+   ],
+   "comment": "",
+   "laws": [
+    "所得税法"
+   ],
    "theme": "税制改正",
    "weight": "高",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000012",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided",
-    "d30"
+    "d30:2027-01-01"
    ]
   },
-  "租税特別措置法||20261201": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2026-12-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
+  "507AC0000000013": {
+   "title": "所得税法等の一部を改正する法律",
+   "num": "令和七年法律第十三号",
+   "promulgate": "2025-03-31",
+   "dates": [
+    "2027-01-01"
+   ],
+   "comment": "",
+   "laws": [
+    "所得税法"
+   ],
    "theme": "税制改正",
    "weight": "高",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/507AC0000000013",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided",
-    "d30"
+    "d30:2027-01-01"
    ]
   },
-  "租税特別措置法||20270520": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2027-05-20",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
+  "506AC0000000008": {
+   "title": "所得税法等の一部を改正する法律",
+   "num": "令和六年法律第八号",
+   "promulgate": "2024-03-30",
+   "dates": [
+    "2027-01-01"
+   ],
+   "comment": "",
+   "laws": [
+    "所得税法"
+   ],
    "theme": "税制改正",
    "weight": "高",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/506AC0000000008",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2027-01-01"
+   ]
+  },
+  "505AC0000000003": {
+   "title": "所得税法等の一部を改正する法律",
+   "num": "令和五年法律第三号",
+   "promulgate": "2023-03-31",
+   "dates": [
+    "2027-01-01"
+   ],
+   "comment": "",
+   "laws": [
+    "所得税法"
+   ],
+   "theme": "税制改正",
+   "weight": "高",
+   "url": "https://laws.e-gov.go.jp/law/505AC0000000003",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2027-01-01"
+   ]
+  },
+  "508AC0000000002": {
+   "title": "地方税法等の一部を改正する法律",
+   "num": "令和八年法律第二号",
+   "promulgate": "2026-03-31",
+   "dates": [
+    "2027-01-01",
+    "2027-04-01",
+    "2027-05-01",
+    "2027-05-20",
+    "2027-05-26",
+    "2027-06-18",
+    "2027-10-01",
+    "2028-01-01",
+    "2028-04-01",
+    "2029-01-01",
+    "2029-04-01"
+   ],
+   "comment": "",
+   "laws": [
+    "地方税法"
+   ],
+   "theme": "税制改正",
+   "weight": "高",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000002",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2027-01-01"
+   ]
+  },
+  "507AC0000000007": {
+   "title": "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律",
+   "num": "令和七年法律第七号",
+   "promulgate": "2025-03-31",
+   "dates": [
+    "2027-01-01",
+    "2027-04-01"
+   ],
+   "comment": "",
+   "laws": [
+    "地方税法"
+   ],
+   "theme": "税制改正",
+   "weight": "高",
+   "url": "https://laws.e-gov.go.jp/law/507AC0000000007",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2027-01-01"
+   ]
+  },
+  "506AC0000000004": {
+   "title": "地方税法等の一部を改正する法律",
+   "num": "令和六年法律第四号",
+   "promulgate": "2024-03-30",
+   "dates": [
+    "2027-01-01"
+   ],
+   "comment": "",
+   "laws": [
+    "地方税法"
+   ],
+   "theme": "税制改正",
+   "weight": "高",
+   "url": "https://laws.e-gov.go.jp/law/506AC0000000004",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2027-01-01"
+   ]
+  },
+  "508AC0000000045": {
+   "title": "民法等の一部を改正する法律",
+   "num": "令和八年法律第四十五号",
+   "promulgate": "2026-06-24",
+   "dates": [
+    "2027-06-23",
+    "2028-12-23",
+    "2029-06-23"
+   ],
+   "comment": "",
+   "laws": [
+    "民法"
+   ],
+   "theme": "不動産・民法・会社法",
+   "weight": "中",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000045",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided"
    ]
   },
-  "租税特別措置法||次号に掲げる規定の施行の日の属する年の翌年の一月一日": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": null,
-   "enforcement_comment": "次号に掲げる規定の施行の日の属する年の翌年の一月一日",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
+  "508AC0000000068": {
+   "title": "電気事業法の一部を改正する法律",
+   "num": "令和八年法律第六十八号",
+   "promulgate": "2026-07-24",
+   "dates": [
+    "2027-07-23"
+   ],
+   "comment": "",
+   "laws": [
+    "電気事業法"
+   ],
+   "theme": "建設・電気・危険物の法令",
+   "weight": "中",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000068",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided"
    ]
   },
-  "租税特別措置法||20280401": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2028-04-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
+  "504AC0000000074": {
+   "title": "高圧ガス保安法等の一部を改正する法律",
+   "num": "令和四年法律第七十四号",
+   "promulgate": "2022-06-22",
+   "dates": [
+    "2026-12-21"
+   ],
+   "comment": "",
+   "laws": [
+    "高圧ガス保安法"
+   ],
+   "theme": "建設・電気・危険物の法令",
+   "weight": "低",
+   "url": "https://laws.e-gov.go.jp/law/504AC0000000074",
+   "first_seen": "2026-12-04",
+   "notified": [
+    "decided",
+    "d30:2026-12-21"
+   ]
+  },
+  "508AC0000000048": {
+   "title": "著作権法の一部を改正する法律",
+   "num": "令和八年法律第四十八号",
+   "promulgate": "2026-06-24",
+   "dates": [
+    "2029-06-23"
+   ],
+   "comment": "",
+   "laws": [
+    "著作権法"
+   ],
+   "theme": "著作権・AI",
+   "weight": "中",
+   "url": "https://laws.e-gov.go.jp/law/508AC0000000048",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided"
    ]
   },
-  "租税特別措置法||産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": null,
-   "enforcement_comment": "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
+  "507AC0000000037": {
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律",
+   "num": "令和七年法律第三十七号",
+   "promulgate": "2025-05-21",
+   "dates": [
+    "2027-05-20",
+    "2028-05-20"
+   ],
+   "comment": "",
+   "laws": [
+    "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律"
+   ],
+   "theme": "報酬改定（医療・介護・調剤）",
    "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided"
-   ]
-  },
-  "租税特別措置法||20261120": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2026-11-20",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided"
-   ]
-  },
-  "租税特別措置法||都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": null,
-   "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided"
-   ]
-  },
-  "租税特別措置法||20261124": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2026-11-24",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided"
-   ]
-  },
-  "租税特別措置法||20300101": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": "2030-01-01",
-   "enforcement_comment": "",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
-   "notified": [
-    "decided"
-   ]
-  },
-  "租税特別措置法||公布の日から起算して一年を超えない範囲内において政令で定める日": {
-   "law_name": "租税特別措置法",
-   "amend_name": "",
-   "promulgation": "2026-12-01",
-   "enforcement_date": null,
-   "enforcement_comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
-   "url": "https://laws.e-gov.go.jp/",
-   "theme": "税制改正",
-   "weight": "高",
-   "first_seen": "2026-12-01",
+   "url": "https://laws.e-gov.go.jp/law/507AC0000000037",
+   "first_seen": "2026-12-04",
    "notified": [
     "decided"
    ]
   }
  },
- "laws_checked_until": "2026-12-04"
+ "law_ids": {
+  "労働基準法": "322AC0000000049",
+  "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律": "403AC0000000076",
+  "労働安全衛生法": "347AC0000000057",
+  "国民年金法": "334AC0000000141",
+  "厚生年金保険法": "329AC0000000115",
+  "健康保険法": "211AC0000000070",
+  "雇用保険法": "349AC0000000116",
+  "所得税法": "340AC0000000033",
+  "法人税法": "340AC0000000034",
+  "消費税法": "363AC0000000108",
+  "相続税法": "325AC0000000073",
+  "租税特別措置法": "332AC0000000026",
+  "国税通則法": "337AC0000000066",
+  "地方税法": "325AC0000000226",
+  "宅地建物取引業法": "327AC1000000176",
+  "借地借家法": "403AC0000000090",
+  "都市計画法": "343AC0000000100",
+  "民法": "129AC0000000089",
+  "会社法": "417AC0000000086",
+  "旅行業法": "327AC0100000239",
+  "建設業法": "324AC0000000100",
+  "電気事業法": "339AC0000000170",
+  "電気工事士法": "335AC0000000139",
+  "消防法": "323AC1000000186",
+  "高圧ガス保安法": "326AC0000000204",
+  "航空法": "327AC0000000231",
+  "著作権法": "345AC0000000048",
+  "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律": "335AC0000000145",
+  "介護保険法": "409AC0000000123",
+  "社会福祉士及び介護福祉士法": "362AC0000000030",
+  "公認心理師法": "427AC1000000068",
+  "調理師法": "333AC0100000147",
+  "毒物及び劇物取締法": "325AC0000000303",
+  "児童福祉法": "322AC0000000164",
+  "日本語教育の適正かつ確実な実施を図るための日本語教育機関の認定等に関する法律": "505AC0000000041"
+ }
 }

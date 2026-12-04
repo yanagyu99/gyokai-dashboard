@@ -1,5 +1,255 @@
 [
  {
+  "id": "9ef51652a6b0eb42",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和八年法律第十二号） ― 施行：2027-01-01／対象：所得税法",
+  "url": "https://laws.e-gov.go.jp/law/508AC0000000012",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "2ba98c301cb67409",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和七年法律第十三号） ― 施行：2027-01-01／対象：所得税法",
+  "url": "https://laws.e-gov.go.jp/law/507AC0000000013",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "deccac0ef29f5b96",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和六年法律第八号） ― 施行：2027-01-01／対象：所得税法",
+  "url": "https://laws.e-gov.go.jp/law/506AC0000000008",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "7b3098fa278978d8",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和五年法律第三号） ― 施行：2027-01-01／対象：所得税法",
+  "url": "https://laws.e-gov.go.jp/law/505AC0000000003",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "3535bcd94a59e0b2",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】地方税法等の一部を改正する法律（令和八年法律第二号） ― 施行：2027-01-01／対象：地方税法",
+  "url": "https://laws.e-gov.go.jp/law/508AC0000000002",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "7b14e56ec048d3d8",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】地方税法及び地方税法等の一部を改正する法律の一部を改正する法律（令和七年法律第七号） ― 施行：2027-01-01／対象：地方税法",
+  "url": "https://laws.e-gov.go.jp/law/507AC0000000007",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "bd2fac4350a7a12d",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】地方税法等の一部を改正する法律（令和六年法律第四号） ― 施行：2027-01-01／対象：地方税法",
+  "url": "https://laws.e-gov.go.jp/law/506AC0000000004",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "125d8478af275b62",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】労働安全衛生法及び作業環境測定法の一部を改正する法律（令和七年法律第三十三号） ― 施行：2027-01-01／対象：労働安全衛生法",
+  "url": "https://laws.e-gov.go.jp/law/507AC0000000033",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 28
+ },
+ {
+  "id": "fab17a2a8ca55b02",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約3か月】健康保険法等の一部を改正する法律（令和八年法律第三十一号） ― 施行：2027-03-01／対象：健康保険法",
+  "url": "https://laws.e-gov.go.jp/law/508AC0000000031",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d90",
+  "days_left": 87
+ },
+ {
+  "id": "f42bdeb440f29902",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "「2027年度新学期 学参・辞典勉強会」、来年2月2日開催へ",
+  "url": "https://www.shinbunka.co.jp/archives/14987",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "学習参考書協会と辞典協会は来年2月2日、オンラインで書店と取次会社を対象とした「2027年度新学期 学参・辞典勉強会」を開催。同1月24日まで、申込みフォームで受け付けている。アーカイブでの視聴を希望する人も事前の申し込"
+ },
+ {
+  "id": "6a81cc6f1dc6243b",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】高圧ガス保安法等の一部を改正する法律（令和四年法律第七十四号） ― 施行：2026-12-21／対象：高圧ガス保安法",
+  "url": "https://laws.e-gov.go.jp/law/504AC0000000074",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "建設・電気・危険物の法令"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 17
+ },
+ {
+  "id": "de750168749b6878",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "ベビーカレンダー、オレンジページを子会社化",
+  "url": "https://www.shinbunka.co.jp/archives/14990",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "このほど、オレンジページが保有する全株式を取得して子会社化。11月2日開催の臨時株主総会および臨時取締役会でオレンジページの新役員体制を決定した。ベビーカレンダー社長の安田啓司氏が取締役会長、堀口育代氏が代表取締役社長に"
+ },
+ {
+  "id": "f3a7527d8480d2af",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "日教販、増収減益の決算",
+  "url": "https://www.shinbunka.co.jp/archives/14985",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "12月3日、第78期（2025.10.1～26.9.30）決算と役員人事を発表した。売上高は289億0900万円（前年比0.2％増）で増収。利益面では、営業利益1億9300万円（同41.1％減）、経常利益1億6500万円"
+ },
+ {
   "id": "36a4d50f531e9e80",
   "source": "shinbunka",
   "source_name": "新文化",
@@ -84,6 +334,24 @@
   "summary": "来年1月12日、次の住所で営業を開始する。 〒113-0033　東京都文京区本郷1-4-5　後楽園PREX5階（電話・FAX番号は従来通り）"
  },
  {
+  "id": "3240d4a17859a944",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「確定拠出年金制度について」及び「確定給付企業年金制度について」の一部改正案及び「確定拠出年金の企業型年金に係る規約の承認基準等について」及び「確定給付企業年金の規約の承認及び認可の基準等について」の一部改正案に関する御意見募集（パブリックコメント）について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260283&Mode=0",
+  "date": "2026-12-02",
+  "first_seen": "2026-12-04",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/03 受付締切日時：2027/01/01 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働年金局企業年金・個人年金課\n電話：03－5253－1111（内線：3330）"
+ },
+ {
   "id": "3a756b5860258fae",
   "source": "kanpo",
   "source_name": "官報（目次）",
@@ -96,6 +364,24 @@
   "score": 2.0,
   "important": false,
   "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "d3776ad7e33b5f9a",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "最低賃金の改正決定に関する公示（岡山労働局最低賃金公示六・七） 8",
+  "url": "https://www.kanpo.go.jp/20261204/20261204h01842/20261204h018420008f.html",
+  "date": null,
+  "first_seen": "2026-12-04",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
   "baseline": false,
   "summary": ""
  },
@@ -202,446 +488,6 @@
   "summary": ""
  },
  {
-  "id": "754ada0397d8e087",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】租税特別措置法（施行：2027-01-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-02",
-  "first_seen": "2026-12-02",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 30
- },
- {
-  "id": "656a8639bc3bc0f2",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】所得税法（施行：2026-12-01） ― 所得税法等の一部を改正する法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=340AC0000000033_20261201_508AC0000000012",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "bd092ed7f8a4d30d",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2026-12-01） ― 所得税法等の一部を改正する法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=332AC0000000026_20261201_508AC0000000012",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "008d9ca11d9efe7c",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】所得税法（施行：2026-12-01） ― 所得税法等の一部を改正する法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=340AC0000000033_20261201_508AC0000000012",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
- },
- {
-  "id": "c06beb0b4252014f",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】租税特別措置法（施行：2026-12-01） ― 所得税法等の一部を改正する法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=332AC0000000026_20261201_508AC0000000012",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
- },
- {
-  "id": "0ee9047a17d5ce54",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2027-01-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "d4e1ecadc7bd7f00",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】所得税法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "40a58b94ffdda544",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "a1fbff67d853ee08",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2027-05-20）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "1a1abc4f81f3fc3a",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：次号に掲げる規定の施行の日の属する年の翌年の一月一日）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "55fa0c0939035b1f",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2028-04-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "74e63c0f43c0992e",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "c782b70261240692",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2026-11-20）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "7c0bb154888d8dd8",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "d2eb8afd8a18567d",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2026-11-24）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "c3368c2657b04bf4",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：2030-01-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "634d28e212824372",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】租税特別措置法（施行：公布の日から起算して一年を超えない範囲内において政令で定める日）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "9e8d9ae48b722a0f",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約3か月】租税特別措置法（施行：2027-01-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d90",
-  "days_left": 31
- },
- {
-  "id": "b875530da9183991",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】所得税法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
- },
- {
-  "id": "111206d6cf9b552a",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】租税特別措置法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
- },
- {
-  "id": "64f973e783af07e0",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】厚生年金保険法（施行：2026-12-01） ― 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=329AC0000000115_20261201_507AC0000000074",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "f7430375636dcda3",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】厚生年金保険法（施行：2026-12-01） ― 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-  "url": "https://elaws.e-gov.go.jp/document?lawid=329AC0000000115_20261201_507AC0000000074",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
- },
- {
   "id": "f8ef87ca6fc556c7",
   "source": "exam",
   "source_name": "安全衛生技術試験協会",
@@ -656,46 +502,6 @@
   "labels": [],
   "baseline": false,
   "summary": ""
- },
- {
-  "id": "6bb0a63ec480a850",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【改正が決まりました】厚生年金保険法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "decided",
-  "days_left": null
- },
- {
-  "id": "66a81397923899a1",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】厚生年金保険法（施行：2026-12-01）",
-  "url": "https://laws.e-gov.go.jp/",
-  "date": "2026-12-01",
-  "first_seen": "2026-12-01",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 0
  },
  {
   "id": "1d9194f1159f5f28",
