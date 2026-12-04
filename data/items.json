@@ -1,11 +1,11 @@
 [
  {
-  "id": "9ef51652a6b0eb42",
+  "id": "fb5741ba7af51b07",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
   "group": "法令・制度",
   "kind": "law",
-  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和八年法律第十二号） ― 施行：2027-01-01／対象：所得税法",
+  "title": "【施行まで約1か月】所得税法（2027-01-01施行）― 所得税法等の一部を改正する法律（令和八年法律第十二号） ほか3件",
   "url": "https://laws.e-gov.go.jp/law/508AC0000000012",
   "date": "2026-12-04",
   "first_seen": "2026-12-04",
@@ -20,72 +20,12 @@
   "days_left": 28
  },
  {
-  "id": "2ba98c301cb67409",
+  "id": "721cf741722d4629",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
   "group": "法令・制度",
   "kind": "law",
-  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和七年法律第十三号） ― 施行：2027-01-01／対象：所得税法",
-  "url": "https://laws.e-gov.go.jp/law/507AC0000000013",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "deccac0ef29f5b96",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和六年法律第八号） ― 施行：2027-01-01／対象：所得税法",
-  "url": "https://laws.e-gov.go.jp/law/506AC0000000008",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "7b3098fa278978d8",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】所得税法等の一部を改正する法律（令和五年法律第三号） ― 施行：2027-01-01／対象：所得税法",
-  "url": "https://laws.e-gov.go.jp/law/505AC0000000003",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "3535bcd94a59e0b2",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】地方税法等の一部を改正する法律（令和八年法律第二号） ― 施行：2027-01-01／対象：地方税法",
+  "title": "【施行まで約1か月】地方税法（2027-01-01施行）― 地方税法等の一部を改正する法律（令和八年法律第二号） ほか2件",
   "url": "https://laws.e-gov.go.jp/law/508AC0000000002",
   "date": "2026-12-04",
   "first_seen": "2026-12-04",
@@ -100,52 +40,12 @@
   "days_left": 28
  },
  {
-  "id": "7b14e56ec048d3d8",
+  "id": "fd1e0bd8ac89aaac",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
   "group": "法令・制度",
   "kind": "law",
-  "title": "【施行まで約1か月】地方税法及び地方税法等の一部を改正する法律の一部を改正する法律（令和七年法律第七号） ― 施行：2027-01-01／対象：地方税法",
-  "url": "https://laws.e-gov.go.jp/law/507AC0000000007",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "bd2fac4350a7a12d",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】地方税法等の一部を改正する法律（令和六年法律第四号） ― 施行：2027-01-01／対象：地方税法",
-  "url": "https://laws.e-gov.go.jp/law/506AC0000000004",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "125d8478af275b62",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】労働安全衛生法及び作業環境測定法の一部を改正する法律（令和七年法律第三十三号） ― 施行：2027-01-01／対象：労働安全衛生法",
+  "title": "【施行まで約1か月】労働安全衛生法（2027-01-01施行）― 労働安全衛生法及び作業環境測定法の一部を改正する法律（令和七年法律第三十三号）",
   "url": "https://laws.e-gov.go.jp/law/507AC0000000033",
   "date": "2026-12-04",
   "first_seen": "2026-12-04",
@@ -160,12 +60,12 @@
   "days_left": 28
  },
  {
-  "id": "fab17a2a8ca55b02",
+  "id": "48f88e9355505f39",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
   "group": "法令・制度",
   "kind": "law",
-  "title": "【施行まで約3か月】健康保険法等の一部を改正する法律（令和八年法律第三十一号） ― 施行：2027-03-01／対象：健康保険法",
+  "title": "【施行まで約3か月】健康保険法（2027-03-01施行）― 健康保険法等の一部を改正する法律（令和八年法律第三十一号）",
   "url": "https://laws.e-gov.go.jp/law/508AC0000000031",
   "date": "2026-12-04",
   "first_seen": "2026-12-04",
@@ -198,12 +98,12 @@
   "summary": "学習参考書協会と辞典協会は来年2月2日、オンラインで書店と取次会社を対象とした「2027年度新学期 学参・辞典勉強会」を開催。同1月24日まで、申込みフォームで受け付けている。アーカイブでの視聴を希望する人も事前の申し込"
  },
  {
-  "id": "6a81cc6f1dc6243b",
+  "id": "adf77f02ce283b9c",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
   "group": "法令・制度",
   "kind": "law",
-  "title": "【施行まで約1か月】高圧ガス保安法等の一部を改正する法律（令和四年法律第七十四号） ― 施行：2026-12-21／対象：高圧ガス保安法",
+  "title": "【施行まで約1か月】高圧ガス保安法（2026-12-21施行）― 高圧ガス保安法等の一部を改正する法律（令和四年法律第七十四号）",
   "url": "https://laws.e-gov.go.jp/law/504AC0000000074",
   "date": "2026-12-04",
   "first_seen": "2026-12-04",
