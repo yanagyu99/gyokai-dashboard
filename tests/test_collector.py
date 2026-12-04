@@ -146,58 +146,75 @@ def test_exclusion():
     assert not is_excluded("書協が日販GHDに再質問状", {}, settings)
 
 
-# ---------------------------------------------------------------- 法令
-LAW_XML = """<?xml version="1.0" encoding="UTF-8"?><DataRoot><Result><Code>0</Code><Message/></Result>
-<ApplData><Date>20261127</Date>
-<LawNameListInfo><LawTypeName>法律</LawTypeName><LawNo>昭和二十二年法律第四十九号</LawNo><LawName>労働基準法</LawName>
-<PromulgationDate>19470407</PromulgationDate><AmendName>労働基準法の一部を改正する法律</AmendName><AmendNo>令和八年法律第五十号</AmendNo>
-<AmendPromulgationDate>20261127</AmendPromulgationDate><EnforcementDate>20270401</EnforcementDate><EnforcementComment/>
-<LawId>322AC0000000049</LawId><LawUrl>https://laws.e-gov.go.jp/law/322AC0000000049</LawUrl></LawNameListInfo>
-<LawNameListInfo><LawTypeName>法律</LawTypeName><LawName>道路交通法</LawName><EnforcementDate>20270101</EnforcementDate><LawId>335AC0000000105</LawId></LawNameListInfo>
-<LawNameListInfo><LawTypeName>法律</LawTypeName><LawName>旅行業法</LawName><AmendNo>令和八年法律第六十号</AmendNo><EnforcementDate/>
-<EnforcementComment>公布の日から起算して一年を超えない範囲内において政令で定める日</EnforcementComment><LawId>327AC0000000239</LawId></LawNameListInfo>
-</ApplData></DataRoot>"""
+# ---------------------------------------------------------------- 法令（API v2）
+LAWS_SEARCH = {"laws": [
+    {"law_info": {"law_id": "322AC0000000049"}, "revision_info": {"law_title": "労働基準法"}},
+    {"law_info": {"law_id": "999AC"}, "revision_info": {"law_title": "労働基準法施行規則"}},
+]}
 
 
-def test_law_updates_and_reminders():
-    watch = laws.load_watchlist(CONFIG)
-    rows = laws.parse_update_xml(LAW_XML)
-    assert len(rows) == 3
-    store: dict = {}
-    today = date(2026, 11, 27)
-    ev = laws.record_updates(store, rows, watch, today)
-    assert [e["law_event"] for e in ev] == ["decided", "decided"]     # 道路交通法は見張っていない
-    assert "労働基準法" in ev[0]["title"] and "2027-04-01" in ev[0]["title"]
-    assert "政令で定める日" in ev[1]["title"]
-    # 同じ改正は2回記録しない
-    assert laws.record_updates(store, rows, watch, today) == []
-    # 3か月前（2027-01-01 は残り90日）
-    assert [e["law_event"] for e in laws.due_reminders(store, date(2027, 1, 1))] == ["d90"]
-    assert laws.due_reminders(store, date(2027, 1, 2)) == []         # 1回だけ
-    assert [e["law_event"] for e in laws.due_reminders(store, date(2027, 3, 2))] == ["d30"]
-    assert laws.due_reminders(store, date(2027, 4, 2)) == []         # 施行後は出さない
+def _rev(aid, title, enforce=None, comment="", status="UnEnforced", prom="2026-11-27"):
+    return {"amendment_law_id": aid, "amendment_law_title": title, "amendment_law_num": "令和八年法律第五十号",
+            "amendment_promulgate_date": prom, "amendment_enforcement_date": enforce,
+            "amendment_enforcement_comment": comment, "current_revision_status": status}
 
 
-def test_reminder_skips_90_when_found_late():
-    watch = laws.load_watchlist(CONFIG)
-    store: dict = {}
-    rows = [{"LawName": "消費税法", "EnforcementDate": "20270101", "LawId": "x"}]
-    laws.record_updates(store, rows, watch, date(2026, 12, 10))      # 残り22日で見つかった
-    assert [e["law_event"] for e in laws.due_reminders(store, date(2026, 12, 10))] == ["d30"]
+def test_pick_law_id_exact_name():
+    assert laws.pick_law_id(LAWS_SEARCH, "労働基準法") == "322AC0000000049"
+    assert laws.pick_law_id(LAWS_SEARCH, "民法") is None
 
 
-def test_update_page_fallback():
-    text = ("地方税法(昭和二十五年法律第二百二十六号) 令和9年05月01日施行 令和8年07月06日更新 "
-            "地方税法(昭和二十五年法律第二百二十六号) 公布の日から起算して三年を超えない範囲内において政令で定める日 令和8年07月06日更新")
-    rows = laws.parse_update_page(text)
-    assert rows[0]["LawName"] == "地方税法" and rows[0]["EnforcementDate"] == "20270501"
-    assert rows[1]["EnforcementDate"] == "" and "政令で定める日" in rows[1]["EnforcementComment"]
+def test_revisions_filter_group_and_remind():
+    watch = {w.name: w for w in laws.load_watchlist(CONFIG)}
+    today = date(2026, 12, 2)
+    store = laws.upgrade_store({})
+    # 1回目（初回）：既に決まっている改正は「決まりました」を出さない
+    laws.record(store, watch["所得税法"], "340AC", laws.parse_revisions({"revisions": [
+        _rev("508AC12", "所得税法等の一部を改正する法律", "2027-01-01"),
+        _rev("508AC41", "産業技術力強化法の一部を改正する法律", "2027-04-01"),   # ほかの法律の改正 → 外す
+        _rev("507AC10", "所得税法等の一部を改正する法律（旧）", "2026-04-01", status="CurrentEnforced"),  # 施行済み → 外す
+    ]}), today, baseline=True)
+    laws.record(store, watch["租税特別措置法"], "332AC", laws.parse_revisions({"revisions": [
+        _rev("508AC12", "所得税法等の一部を改正する法律", "2027-01-01"),          # 租税特別措置法の名前が入っていない → 外す
+    ]}), today, baseline=True)
+    assert laws.new_decided(store) == []
+    assert len(store["acts"]) == 1 and store["acts"]["508AC12"]["laws"] == ["所得税法"]
+    # 2回目：新しく公布された改正だけ「決まりました」
+    laws.record(store, watch["労働基準法"], "322AC", laws.parse_revisions({"revisions": [
+        _rev("508AC50", "労働基準法の一部を改正する法律", "2027-04-01"),
+        _rev("508AC50", "労働基準法の一部を改正する法律", "2028-04-01"),          # 段階施行は同じ改正にまとめる
+    ]}), today, baseline=False)
+    ev = laws.new_decided(store)
+    assert len(ev) == 1 and ev[0]["law_event"] == "decided"
+    assert "労働基準法の一部を改正する法律" in ev[0]["title"] and "2027-04-01ほか" in ev[0]["title"]
+    assert ev[0]["url"] == "https://laws.e-gov.go.jp/law/508AC50"
+    # 3か月前・1か月前（施行日ごとに1回）
+    assert [e["law_event"] for e in laws.due_reminders(store, date(2026, 12, 2))] == ["d30"]   # 2027-01-01 は残り30日
+    assert laws.due_reminders(store, date(2026, 12, 3)) == []
+    r = laws.due_reminders(store, date(2027, 1, 1))
+    assert [e["law_event"] for e in r] == ["d90"] and "2027-04-01" in r[0]["title"]
+    assert [e["law_event"] for e in laws.due_reminders(store, date(2028, 1, 2))] == ["d90"]  # 2028-04-01 の分
 
 
-def test_dates_to_check():
-    assert laws.dates_to_check({}, date(2026, 11, 30), 14) == [date(2026, 11, 29), date(2026, 11, 30)]
-    st = {"laws_checked_until": "2026-10-01"}
-    assert len(laws.dates_to_check(st, date(2026, 11, 30), 14)) == 15
+def test_undetermined_enforcement_and_upgrade():
+    w = laws.load_watchlist(CONFIG)[0]
+    store = laws.upgrade_store({"laws": {"old": {}}, "laws_checked_until": "2026-11-30"})   # 古い形式は捨てる
+    assert store == {"version": 2, "acts": {}, "law_ids": {}}
+    laws.record(store, w, "x", laws.parse_revisions({"revisions": [
+        _rev("A1", f"{w.name}の一部を改正する法律", None, comment="公布の日から起算して一年を超えない範囲内において政令で定める日")]}),
+        date(2026, 12, 2), baseline=False)
+    ev = laws.new_decided(store)
+    assert "政令で定める日" in ev[0]["title"]
+    assert laws.due_reminders(store, date(2026, 12, 2)) == []
+
+
+def test_law_news_marking():
+    from collector.main import is_law_news
+    names = [w.name for w in laws.load_watchlist(CONFIG)]
+    assert is_law_news("改正労働基準法が成立、2027年4月施行", names)
+    assert is_law_news("所得税法等の一部を改正する法律（法律第十二号）", names)
+    assert not is_law_news("所得税法施行令の一部を改正する政令（政令第三号）", names)
+    assert not is_law_news("書協が日販GHDに再質問状", names)
 
 
 # ---------------------------------------------------------------- 通しの動き（実サイトの代わりに見本を返す）
@@ -210,12 +227,17 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     }
 
     def fake_get(self, url):
-        if "updatelawlists" in url:
-            return LAW_XML, url
+        if "/api/2/laws?" in url:
+            return json.dumps(LAWS_SEARCH), url
+        if "/api/2/law_revisions/" in url:
+            if url.endswith("322AC0000000049"):
+                return json.dumps({"revisions": [_rev("508AC50", "労働基準法の一部を改正する法律", "2027-04-01")]}), url
+            return json.dumps({"revisions": []}), url
         if url in pages:
             return pages[url], url
         raise m.requests.ConnectionError("offline")
 
+    import json
     monkeypatch.setattr(m.Fetcher, "get", fake_get)
     monkeypatch.setattr(m, "DATA", tmp_path)
     assert m.main(["--today", "2026-11-27", "--only", "shinbunka,jbpa,anta,laws"]) == 0
@@ -228,7 +250,9 @@ def test_main_end_to_end(tmp_path, monkeypatch):
     assert not any("定期研修" in t for t in titles)                        # require_match で対象外
     assert all(it["baseline"] for it in items if it["source"] != "laws")   # 初回は新着扱いしない
     law_items = [it for it in items if it["source"] == "laws"]
-    assert len(law_items) == 2 and all(it["important"] for it in law_items)
+    assert law_items == []                       # 初回は既に決まっている改正を通知しない
+    store = json.loads((tmp_path / "laws.json").read_text(encoding="utf-8"))
+    assert list(store["acts"]) == ["508AC50"] and store["law_ids"]["労働基準法"] == "322AC0000000049"
     log = json.loads((tmp_path / "runlog.json").read_text(encoding="utf-8"))
     assert log["sources"]["shinbunka"]["how"].startswith("RSS")
     # 2日目：同じ内容なら新規0、新しい記事だけが baseline=False で足される

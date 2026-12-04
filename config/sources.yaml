@@ -218,10 +218,8 @@ sources:
     keywords: ["電気工事士: 高", "電気主任技術者: 中"]
     max_items: 30
 
-# 法令の施行日の見張り（e-Gov法令検索の更新法令一覧）
+# 法令の改正の見張り（e-Gov 法令API Version 2）
 laws:
   enabled: true
-  api: https://laws.e-gov.go.jp/api/1/updatelawlists/{date}   # {date} = yyyyMMdd
-  fallback_page: https://laws.e-gov.go.jp/update/
-  catch_up_days: 14        # 止まっていた日数分さかのぼる上限
+  api: https://laws.e-gov.go.jp/api/2
   remind_days: [90, 30]    # 施行の何日前に知らせるか（3か月前・1か月前）

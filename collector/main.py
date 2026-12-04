@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -158,39 +159,45 @@ def run_laws(cfg: dict, fetch: Fetcher, store: dict, today: date, log: dict) -> 
         return []
     watch = lawmod.load_watchlist(CONFIG)
     t0 = time.time()
-    rows, errors, checked = [], [], []
-    for d in lawmod.dates_to_check(store, today, lc.get("catch_up_days", 14)):
+    api = lc.get("api", "https://laws.e-gov.go.jp/api/2")
+    baseline = not store.get("acts")            # 初回は、すでに決まっている改正を「新しく決まった」とはしない
+    ids = store.setdefault("law_ids", {})
+    errors, checked, revs_total = [], 0, 0
+    for law in watch:
         try:
-            text, _ = fetch.get(lc["api"].format(date=d.strftime("%Y%m%d")))
-            got = lawmod.parse_update_xml(text)
-            rows += got
-            checked.append(d)
-        except requests.HTTPError as e:
-            if e.response is not None and e.response.status_code == 404:
-                checked.append(d)          # その日は更新なし
-            else:
-                errors.append(f"{d}: HTTP {e.response.status_code if e.response is not None else '?'}")
-        except Exception as e:
-            errors.append(f"{d}: {e.__class__.__name__}")
-    method = "API"
-    if not checked and lc.get("fallback_page"):
-        try:
-            text, _ = fetch.get(lc["fallback_page"])
-            from bs4 import BeautifulSoup
-            rows = lawmod.parse_update_page(BeautifulSoup(text, "lxml").get_text(" "))
-            method = "更新ページ（予備）"
-            checked.append(today)
-        except requests.RequestException as e:
-            errors.append(f"予備: {e.__class__.__name__}")
-    if not checked:
-        method = "取得できず"
-    events = lawmod.record_updates(store, rows, watch, today)
-    events += lawmod.due_reminders(store, today, lc.get("remind_days", [90, 30]))
-    if checked:
-        store["laws_checked_until"] = max(checked).isoformat()
-    log["laws"] = {"method": method, "rows": len(rows), "events": len(events),
-                   "errors": errors, "sec": round(time.time() - t0, 1)}
+            law_id = ids.get(law.name)
+            if not law_id:
+                text, _ = fetch.get(f"{api}/laws?law_title={requests.utils.quote(law.name)}&law_type=Act")
+                data = json.loads(text)
+                law_id = lawmod.pick_law_id(data, law.name)
+                if not law_id:
+                    hint = "" if errors else f"（応答の項目: {list(data)[:6]}）"   # 形式の確認用に最初の1件だけ
+                    errors.append(f"{law.name}: 見つからない{hint}")
+                    continue
+                ids[law.name] = law_id
+            text, _ = fetch.get(f"{api}/law_revisions/{law_id}")
+            revs = lawmod.parse_revisions(json.loads(text))
+            revs_total += len(revs)
+            lawmod.record(store, law, law_id, revs, today, baseline)
+            checked += 1
+        except Exception as e:      # 1つの法律が失敗しても続ける
+            errors.append(f"{law.name}: {e.__class__.__name__}")
+    events = lawmod.new_decided(store) + lawmod.due_reminders(store, today, lc.get("remind_days", [90, 30]))
+    log["laws"] = {"method": "API v2" if checked else "取得できず", "checked": checked, "watch": len(watch),
+                   "revisions": revs_total, "acts": len(store.get("acts", {})), "events": len(events),
+                   "baseline": baseline, "errors": errors[:10], "sec": round(time.time() - t0, 1)}
     return events
+
+
+_LAW_WORDS = re.compile(r"改正|成立|公布|施行|閣議決定")
+_MINOR_RULES = re.compile(r"施行令|施行規則|省令|政令|告示|規則の一部")
+
+
+def is_law_news(title: str, law_names: list[str]) -> bool:
+    """見張っている法律の改正についての記事か（「法令の動き」にも出す）。"""
+    if _MINOR_RULES.search(title):          # 施行令・施行規則・省令などの細かい改正は出さない
+        return False
+    return bool(_LAW_WORDS.search(title)) and any(n in title for n in law_names)
 
 
 # ---------------------------------------------------------------- 本体
@@ -208,11 +215,14 @@ def main(argv=None) -> int:
     only = set(args.only.split(",")) if args.only else None
 
     items: list[dict] = load_json(DATA / "items.json", [])
-    store: dict = load_json(DATA / "laws.json", {})
+    store: dict = lawmod.upgrade_store(load_json(DATA / "laws.json", {}))
+    if store.get("acts") == {} and any(it["source"] == "laws" for it in items):
+        items = [it for it in items if it["source"] != "laws"]     # 古い形式の法令の通知は消す
     known = {it["id"] for it in items}
     by_id = {it["id"]: it for it in items}
     known_sources = {it["source"] for it in items}
     fetch = Fetcher(settings)
+    law_names = [w.name for w in lawmod.load_watchlist(CONFIG)]
     sources = [s for s in cfg["sources"] if s.get("enabled", True) and (not only or s["id"] in only)]
     log = {"run_at": today.isoformat(), "sources": {}}
 
@@ -247,7 +257,8 @@ def main(argv=None) -> int:
                 continue
             if len(samples) < 6:
                 samples.append(f"[{score:.1f}] {e.date or '日付なし'} {title}" + (f" ｜{'・'.join(labels)}" if labels else ""))
-            it = make_item(src, title, e.url, e.date, today, score, labels, baseline, summary=e.summary)
+            extra = {"law_news": True} if is_law_news(title, law_names) else None
+            it = make_item(src, title, e.url, e.date, today, score, labels, baseline, extra, summary=e.summary)
             if it["id"] in known:
                 # 号ごとの見出し枠は、本文がより長く取れたら差し替える
                 if src.get("kind") == "issue" and it["id"] in by_id and len(it["summary"]) > len(by_id[it["id"]].get("summary", "")):
@@ -310,7 +321,12 @@ def print_summary(log: dict, new_items: list[dict], show_samples: bool = False) 
                 print(f"      {smp}")
     if "laws" in log:
         l = log["laws"]
-        print(f"法令: {l['method']} 更新{l['rows']}件 通知{l['events']}件 {'エラー: ' + '; '.join(l['errors']) if l['errors'] else ''}")
+        line = f"法令: {l['method']} {l['checked']}/{l['watch']}法を確認 改正記録{l['revisions']}件 → 見張り対象の改正{l['acts']}件 通知{l['events']}件"
+        if l.get("baseline"):
+            line += " ※初回のため「決まりました」の通知は出さない"
+        print(line)
+        if l["errors"]:
+            print("  エラー: " + "; ".join(l["errors"]))
     imp = [it for it in new_items if it["important"] and not it["baseline"]]
     print(f"-- 新しい重要記事 {len(imp)}件 --")
     for it in imp[:20]:
