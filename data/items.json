@@ -1,5 +1,39 @@
 [
  {
+  "id": "7b333a167170d755",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "書店議連、木原官房長官にトラック新法関連の要望書提出",
+  "url": "https://www.shinbunka.co.jp/archives/15000",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "「街の本屋さんを元気にして、日本の文化を守る議員連盟（書店議連）」は12月4日、東京・千代田区の衆議院第二議員会館で、「トラック新法の制度設計及び運用に関する要望書」を木原稔官房長官に提出した。 要望書は10月23日の総"
+ },
+ {
+  "id": "f68fd8e94b53f7e6",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "Gakken、「最強王図鑑」シリーズをTCG化 来年3月25日発売へ",
+  "url": "https://www.shinbunka.co.jp/archives/14997",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "来年3月25日、累計700万部を突破している児童書「最強王図鑑」シリーズをモチーフとしたトレーディングカードゲーム（TCG）、「最強王図鑑カードゲーム」を発売する。 3月25日発売の第1弾は全139種類。カード38種類・"
+ },
+ {
   "id": "fb5741ba7af51b07",
   "source": "laws",
   "source_name": "法令の改正（e-Gov）",
