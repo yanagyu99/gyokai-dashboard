@@ -41,11 +41,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase --quiet
           git add data/weekly.json
           if git diff --cached --quiet; then
             echo "変更なし"
           else
             git commit -m "週次選別 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git pull --rebase --quiet
             git push
           fi
