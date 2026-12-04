@@ -199,7 +199,7 @@ def test_revisions_filter_group_and_remind():
 def test_undetermined_enforcement_and_upgrade():
     w = laws.load_watchlist(CONFIG)[0]
     store = laws.upgrade_store({"laws": {"old": {}}, "laws_checked_until": "2026-11-30"})   # 古い形式は捨てる
-    assert store == {"version": 2, "acts": {}, "law_ids": {}}
+    assert store == {"version": 3, "acts": {}, "law_ids": {}}
     laws.record(store, w, "x", laws.parse_revisions({"revisions": [
         _rev("A1", f"{w.name}の一部を改正する法律", None, comment="公布の日から起算して一年を超えない範囲内において政令で定める日")]}),
         date(2026, 12, 2), baseline=False)
@@ -347,3 +347,18 @@ def test_issue_body_and_feed_tail():
 <p>The post 【本紙ヘッドライン】 first appeared on 新文化オンライン.</p></div></article><footer>著作権</footer></body></html>"""
     body = extract.article_text(html)
     assert body.split("\n") == ["AIによる図書館の変化／「所蔵」から「利用」へ（1面）", "トーハン 連結中間決算（2面）"]
+
+
+def test_reminders_grouped_by_law_and_date():
+    watch = {w.name: w for w in laws.load_watchlist(CONFIG)}
+    store = laws.upgrade_store({})
+    laws.record(store, watch["所得税法"], "340AC", laws.parse_revisions({"revisions": [
+        _rev("505AC3", "所得税法等の一部を改正する法律", "2027-01-01", prom="2023-03-31"),
+        _rev("506AC8", "所得税法等の一部を改正する法律", "2027-01-01", prom="2024-03-30"),
+        _rev("508AC12", "所得税法等の一部を改正する法律", "2027-01-01", prom="2026-03-31"),
+    ]}), date(2026, 12, 4), baseline=True)
+    ev = laws.due_reminders(store, date(2026, 12, 4))
+    assert len(ev) == 1 and ev[0]["law_event"] == "d30"
+    assert ev[0]["title"].startswith("【施行まで約1か月】所得税法（2027-01-01施行）") and ev[0]["title"].endswith("ほか2件")
+    assert ev[0]["url"].endswith("508AC12")          # いちばん新しい改正法へのリンク
+    assert laws.due_reminders(store, date(2026, 12, 5)) == []

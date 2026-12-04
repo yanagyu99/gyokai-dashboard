@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-STORE_VERSION = 2
+STORE_VERSION = 3
 LAW_PAGE = "https://laws.e-gov.go.jp/law/{law_id}"
 
 
@@ -131,10 +131,11 @@ def new_decided(store: dict) -> list[dict]:
 
 
 def due_reminders(store: dict, today: date, remind_days=(90, 30)) -> list[dict]:
-    """施行日が近づいた改正の通知（施行日ごとに、それぞれ1回だけ）。"""
-    events = []
+    """施行日が近づいた改正の通知。同じ法律・同じ施行日の改正は1件にまとめる（段階施行で
+    何年か前の改正法の規定が同じ日に施行されるときに、何件も並ばないように）。"""
     days_sorted = sorted(remind_days, reverse=True)          # [90, 30]
-    for act in store.get("acts", {}).values():
+    groups: dict[tuple, dict] = {}
+    for key, act in store.get("acts", {}).items():
         for ds in act.get("dates", []):
             left = (date.fromisoformat(ds) - today).days
             if left < 0:
@@ -145,9 +146,21 @@ def due_reminders(store: dict, today: date, remind_days=(90, 30)) -> list[dict]:
             tag = f"d{due[-1]}:{ds}"
             if tag in act["notified"]:
                 continue
-            # 見つけた時点で30日を切っていれば、90日前は出さない（上で一番近い方だけを出している）
             act["notified"].append(tag)
-            events.append(_event(act, f"d{due[-1]}", ds, left))
+            g = groups.setdefault((tuple(act["laws"]), ds, due[-1]), {"acts": [], "left": left})
+            g["acts"].append(act)
+    events = []
+    for (law_names, ds, d), g in groups.items():
+        acts = sorted(g["acts"], key=lambda a: a.get("promulgate") or "", reverse=True)   # 新しい改正法が先
+        main = acts[0]
+        title = f"【{_LABEL[f'd{d}']}】{'・'.join(law_names)}（{ds}施行）― {main['title']}"
+        if main.get("num"):
+            title += f"（{main['num']}）"
+        if len(acts) > 1:
+            title += f" ほか{len(acts) - 1}件"
+        top = min(acts, key=lambda a: "高中低".index(a["weight"]))
+        events.append({"title": title, "url": main["url"], "law_event": f"d{d}", "theme": top["theme"],
+                       "weight": top["weight"], "days_left": g["left"]})
     return events
 
 
