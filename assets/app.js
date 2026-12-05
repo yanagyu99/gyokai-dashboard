@@ -86,34 +86,37 @@
     if (!events.length) ul.replaceWith(el("p", "empty", "この60日間に、見張っている法令の動きはありません。"));
     else events.forEach((it) => ul.appendChild(itemRow(it, { hideSource: it.source === "laws" })));
 
-    // 施行予定の一覧（まだ施行されていない改正）
-    const acts = Object.values((laws && laws.acts) || {});
-    const rows = [];
-    acts.forEach((a) => {
-      const future = (a.dates || []).filter((d) => d >= todayStr);
-      if (future.length) future.forEach((d) => rows.push({ a, d }));
-      else if (!(a.dates || []).length) rows.push({ a, d: null });
+    // 施行予定の一覧（同じ法律・同じ施行日は1行にまとめる。まだ施行されていない改正）
+    const groups = {};
+    Object.values((laws && laws.acts) || {}).forEach((a) => {
+      Object.entries(a.dates || {}).forEach(([d, slot]) => {
+        if (d !== "未定" && d < todayStr) return;
+        Object.entries(slot.urls || {}).forEach(([law, url]) => {
+          const g = (groups[law + "|" + d] = groups[law + "|" + d] || { law, d, acts: [], provisional: false, comment: "" });
+          g.acts.push({ a, url });
+          if (slot.provisional) { g.provisional = true; g.comment = g.comment || slot.comment; }
+        });
+      });
     });
-    rows.sort((x, y) => (x.d || "9999").localeCompare(y.d || "9999"));
+    const rows = Object.values(groups).sort((x, y) =>
+      (x.d === "未定" ? "9999" : x.d).localeCompare(y.d === "未定" ? "9999" : y.d) || x.law.localeCompare(y.law));
     const tb = $("law-upcoming");
     if (!rows.length) { $("law-upcoming-box").style.display = "none"; return; }
-    rows.forEach(({ a, d }) => {
+    rows.forEach((g) => {
+      g.acts.sort((p, q) => (q.a.promulgate || "").localeCompare(p.a.promulgate || ""));   // 新しい改正法が先
       const tr = el("tr");
-      tr.appendChild(el("td", null, d || "未定"));
+      const tdDate = el("td", null, g.d);
+      if (g.provisional) tdDate.appendChild(el("div", "sub", "予定"));
+      tr.appendChild(tdDate);
       const td = el("td");
-      const link_ = el("a", null, a.title);
-      link_.href = a.url; link_.target = "_blank"; link_.rel = "noopener noreferrer";
+      const link_ = el("a", null, g.law);
+      link_.href = g.acts[0].url; link_.target = "_blank"; link_.rel = "noopener noreferrer";
       td.appendChild(link_);
-      td.appendChild(el("div", "sub", "対象：" + (a.laws || []).join("・")));
+      const main = g.acts[0].a;
+      td.appendChild(el("div", "sub", main.title + (main.num ? `（${main.num}）` : "") + (g.acts.length > 1 ? ` ほか${g.acts.length - 1}件` : "")));
+      if (g.provisional && g.comment) td.appendChild(el("div", "sub", "施行日：" + g.comment));
       tr.appendChild(td);
-      let left = "";
-      if (d) {
-        const n = Math.round((Date.parse(d) - Date.parse(todayStr)) / 86400e3);
-        left = `${n}日`;
-      } else if (a.comment) {
-        left = "政令で決まる";
-      }
-      tr.appendChild(el("td", null, left));
+      tr.appendChild(el("td", null, g.d !== "未定" ? `${Math.round((Date.parse(g.d) - Date.parse(todayStr)) / 86400e3)}日` : ""));
       tb.appendChild(tr);
     });
   }

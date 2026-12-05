@@ -215,9 +215,10 @@ def main(argv=None) -> int:
     only = set(args.only.split(",")) if args.only else None
 
     items: list[dict] = load_json(DATA / "items.json", [])
-    store: dict = lawmod.upgrade_store(load_json(DATA / "laws.json", {}))
-    if store.get("acts") == {} and any(it["source"] == "laws" for it in items):
-        items = [it for it in items if it["source"] != "laws"]     # 古い形式の法令の通知は消す
+    raw_store = load_json(DATA / "laws.json", {})
+    store: dict = lawmod.upgrade_store(raw_store)
+    if raw_store.get("version") != store["version"]:
+        items = [it for it in items if it["source"] != "laws"]     # 形式が変わったら、古い法令の通知も消して作り直す
     known = {it["id"] for it in items}
     by_id = {it["id"]: it for it in items}
     known_sources = {it["source"] for it in items}
