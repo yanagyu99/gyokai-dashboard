@@ -1,5 +1,105 @@
 [
  {
+  "id": "c1ffd55af4dac658",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】地方税法（2027-01-01施行）― 地方税法等の一部を改正する法律（令和八年法律第二号） ほか2件",
+  "url": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002",
+  "date": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 27
+ },
+ {
+  "id": "3349e9b1a45d20ee",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】所得税法（2027-01-01施行）― 所得税法等の一部を改正する法律（令和八年法律第十二号） ほか3件",
+  "url": "https://laws.e-gov.go.jp/law/340AC0000000033/20270101_508AC0000000012",
+  "date": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 27
+ },
+ {
+  "id": "17f3cb35b5289f0a",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】労働安全衛生法（2027-01-01施行）― 労働安全衛生法及び作業環境測定法の一部を改正する法律（令和七年法律第三十三号）",
+  "url": "https://laws.e-gov.go.jp/law/347AC0000000057/20270101_507AC0000000033",
+  "date": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 27
+ },
+ {
+  "id": "8683864e18369bb8",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約3か月】健康保険法（2027-03-01施行）― 健康保険法等の一部を改正する法律（令和八年法律第三十一号）",
+  "url": "https://laws.e-gov.go.jp/law/211AC0000000070/20270301_508AC0000000031",
+  "date": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d90",
+  "days_left": 86
+ },
+ {
+  "id": "90ea44942abc6ce8",
+  "source": "laws",
+  "source_name": "法令の改正（e-Gov）",
+  "group": "法令・制度",
+  "kind": "law",
+  "title": "【施行まで約1か月】高圧ガス保安法（2026-12-21施行）― 高圧ガス保安法等の一部を改正する法律（令和四年法律第七十四号）",
+  "url": "https://laws.e-gov.go.jp/law/326AC0000000204/20261221_504AC0000000074",
+  "date": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "建設・電気・危険物の法令"
+  ],
+  "baseline": false,
+  "summary": "",
+  "law_event": "d30",
+  "days_left": 16
+ },
+ {
   "id": "7b333a167170d755",
   "source": "shinbunka",
   "source_name": "新文化",
@@ -34,84 +134,22 @@
   "summary": "来年3月25日、累計700万部を突破している児童書「最強王図鑑」シリーズをモチーフとしたトレーディングカードゲーム（TCG）、「最強王図鑑カードゲーム」を発売する。 3月25日発売の第1弾は全139種類。カード38種類・"
  },
  {
-  "id": "fb5741ba7af51b07",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
+  "id": "d718aa5481e5919d",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
   "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】所得税法（2027-01-01施行）― 所得税法等の一部を改正する法律（令和八年法律第十二号） ほか3件",
-  "url": "https://laws.e-gov.go.jp/law/508AC0000000012",
+  "kind": "news",
+  "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
   "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
+  "first_seen": "2026-12-05",
+  "score": 1.0,
+  "important": false,
   "labels": [
-   "税制改正"
+   "旅行業・観光"
   ],
   "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "721cf741722d4629",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】地方税法（2027-01-01施行）― 地方税法等の一部を改正する法律（令和八年法律第二号） ほか2件",
-  "url": "https://laws.e-gov.go.jp/law/508AC0000000002",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 4.0,
-  "important": true,
-  "labels": [
-   "税制改正"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "fd1e0bd8ac89aaac",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】労働安全衛生法（2027-01-01施行）― 労働安全衛生法及び作業環境測定法の一部を改正する法律（令和七年法律第三十三号）",
-  "url": "https://laws.e-gov.go.jp/law/507AC0000000033",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 28
- },
- {
-  "id": "48f88e9355505f39",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約3か月】健康保険法（2027-03-01施行）― 健康保険法等の一部を改正する法律（令和八年法律第三十一号）",
-  "url": "https://laws.e-gov.go.jp/law/508AC0000000031",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 3.0,
-  "important": true,
-  "labels": [
-   "年金・社会保険・労働法"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d90",
-  "days_left": 87
+  "summary": "案の公示日：2026/12/05 受付締切日時：2027/01/03 23:59 カテゴリー：観光 問合せ先（所管省庁・部局名等）：観光庁国際観光部国際観光課"
  },
  {
   "id": "f42bdeb440f29902",
@@ -130,26 +168,6 @@
   ],
   "baseline": false,
   "summary": "学習参考書協会と辞典協会は来年2月2日、オンラインで書店と取次会社を対象とした「2027年度新学期 学参・辞典勉強会」を開催。同1月24日まで、申込みフォームで受け付けている。アーカイブでの視聴を希望する人も事前の申し込"
- },
- {
-  "id": "adf77f02ce283b9c",
-  "source": "laws",
-  "source_name": "法令の改正（e-Gov）",
-  "group": "法令・制度",
-  "kind": "law",
-  "title": "【施行まで約1か月】高圧ガス保安法（2026-12-21施行）― 高圧ガス保安法等の一部を改正する法律（令和四年法律第七十四号）",
-  "url": "https://laws.e-gov.go.jp/law/504AC0000000074",
-  "date": "2026-12-04",
-  "first_seen": "2026-12-04",
-  "score": 2.0,
-  "important": false,
-  "labels": [
-   "建設・電気・危険物の法令"
-  ],
-  "baseline": false,
-  "summary": "",
-  "law_event": "d30",
-  "days_left": 17
  },
  {
   "id": "de750168749b6878",

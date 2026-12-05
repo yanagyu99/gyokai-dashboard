@@ -1,24 +1,46 @@
 {
- "version": 3,
+ "version": 4,
  "acts": {
   "507AC0000000033": {
    "title": "労働安全衛生法及び作業環境測定法の一部を改正する法律",
    "num": "令和七年法律第三十三号",
    "promulgate": "2025-05-14",
-   "dates": [
-    "2027-01-01",
-    "2027-04-01",
-    "2028-04-01",
-    "2030-04-01"
-   ],
-   "comment": "",
    "laws": [
     "労働安全衛生法"
    ],
+   "dates": {
+    "2030-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "労働安全衛生法": "https://laws.e-gov.go.jp/law/347AC0000000057/20300401_507AC0000000033"
+     }
+    },
+    "2028-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "労働安全衛生法": "https://laws.e-gov.go.jp/law/347AC0000000057/20280401_507AC0000000033"
+     }
+    },
+    "2027-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "労働安全衛生法": "https://laws.e-gov.go.jp/law/347AC0000000057/20270401_507AC0000000033"
+     }
+    },
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "労働安全衛生法": "https://laws.e-gov.go.jp/law/347AC0000000057/20270101_507AC0000000033"
+     }
+    }
+   },
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/507AC0000000033",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -28,19 +50,35 @@
    "title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
    "num": "令和七年法律第七十四号",
    "promulgate": "2025-06-20",
-   "dates": [
-    "2027-10-01",
-    "2028-04-01",
-    "2029-06-19"
-   ],
-   "comment": "",
    "laws": [
     "国民年金法"
    ],
+   "dates": {
+    "2029-06-19": {
+     "provisional": true,
+     "comment": "公布の日から起算して四年を超えない範囲内において政令で定める日",
+     "urls": {
+      "国民年金法": "https://laws.e-gov.go.jp/law/334AC0000000141/20290619_507AC0000000074"
+     }
+    },
+    "2028-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "国民年金法": "https://laws.e-gov.go.jp/law/334AC0000000141/20280401_507AC0000000074"
+     }
+    },
+    "2027-10-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "国民年金法": "https://laws.e-gov.go.jp/law/334AC0000000141/20271001_507AC0000000074"
+     }
+    }
+   },
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/507AC0000000074",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
@@ -49,19 +87,35 @@
    "title": "健康保険法等の一部を改正する法律",
    "num": "令和八年法律第三十一号",
    "promulgate": "2026-06-05",
-   "dates": [
-    "2027-03-01",
-    "2027-04-01",
-    "2028-06-04"
-   ],
-   "comment": "",
    "laws": [
     "健康保険法"
    ],
+   "dates": {
+    "2028-06-04": {
+     "provisional": true,
+     "comment": "公布の日から起算して二年を超えない範囲内において政令で定める日",
+     "urls": {
+      "健康保険法": "https://laws.e-gov.go.jp/law/211AC0000000070/20280604_508AC0000000031"
+     }
+    },
+    "2027-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "健康保険法": "https://laws.e-gov.go.jp/law/211AC0000000070/20270401_508AC0000000031"
+     }
+    },
+    "2027-03-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "健康保険法": "https://laws.e-gov.go.jp/law/211AC0000000070/20270301_508AC0000000031"
+     }
+    }
+   },
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000031",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d90:2027-03-01"
@@ -71,17 +125,21 @@
    "title": "雇用保険法等の一部を改正する法律",
    "num": "令和六年法律第二十六号",
    "promulgate": "2024-05-17",
-   "dates": [
-    "2028-10-01"
-   ],
-   "comment": "",
    "laws": [
     "雇用保険法"
    ],
+   "dates": {
+    "2028-10-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "雇用保険法": "https://laws.e-gov.go.jp/law/349AC0000000116/20281001_506AC0000000026"
+     }
+    }
+   },
    "theme": "年金・社会保険・労働法",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/506AC0000000026",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
@@ -90,19 +148,35 @@
    "title": "所得税法等の一部を改正する法律",
    "num": "令和八年法律第十二号",
    "promulgate": "2026-03-31",
-   "dates": [
-    "2027-01-01",
-    "2027-07-22",
-    "2028-01-01"
-   ],
-   "comment": "",
    "laws": [
     "所得税法"
    ],
+   "dates": {
+    "2028-01-01": {
+     "provisional": true,
+     "comment": "次号に掲げる規定の施行の日の属する年の翌年の一月一日",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20280101_508AC0000000012"
+     }
+    },
+    "2027-07-22": {
+     "provisional": true,
+     "comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20270722_508AC0000000012"
+     }
+    },
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20270101_508AC0000000012"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000012",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -112,17 +186,21 @@
    "title": "所得税法等の一部を改正する法律",
    "num": "令和七年法律第十三号",
    "promulgate": "2025-03-31",
-   "dates": [
-    "2027-01-01"
-   ],
-   "comment": "",
    "laws": [
     "所得税法"
    ],
+   "dates": {
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20270101_507AC0000000013"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/507AC0000000013",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -132,17 +210,21 @@
    "title": "所得税法等の一部を改正する法律",
    "num": "令和六年法律第八号",
    "promulgate": "2024-03-30",
-   "dates": [
-    "2027-01-01"
-   ],
-   "comment": "",
    "laws": [
     "所得税法"
    ],
+   "dates": {
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20270101_506AC0000000008"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/506AC0000000008",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -152,17 +234,21 @@
    "title": "所得税法等の一部を改正する法律",
    "num": "令和五年法律第三号",
    "promulgate": "2023-03-31",
-   "dates": [
-    "2027-01-01"
-   ],
-   "comment": "",
    "laws": [
     "所得税法"
    ],
+   "dates": {
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "所得税法": "https://laws.e-gov.go.jp/law/340AC0000000033/20270101_505AC0000000003"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/505AC0000000003",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -172,27 +258,91 @@
    "title": "地方税法等の一部を改正する法律",
    "num": "令和八年法律第二号",
    "promulgate": "2026-03-31",
-   "dates": [
-    "2027-01-01",
-    "2027-04-01",
-    "2027-05-01",
-    "2027-05-20",
-    "2027-05-26",
-    "2027-06-18",
-    "2027-10-01",
-    "2028-01-01",
-    "2028-04-01",
-    "2029-01-01",
-    "2029-04-01"
-   ],
-   "comment": "",
    "laws": [
     "地方税法"
    ],
+   "dates": {
+    "2029-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20290401_508AC0000000002"
+     }
+    },
+    "2029-01-01": {
+     "provisional": true,
+     "comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20290101_508AC0000000002"
+     }
+    },
+    "2028-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20280401_508AC0000000002"
+     }
+    },
+    "2028-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20280101_508AC0000000002"
+     }
+    },
+    "2027-10-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20271001_508AC0000000002"
+     }
+    },
+    "2027-06-18": {
+     "provisional": true,
+     "comment": "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270618_508AC0000000002"
+     }
+    },
+    "2027-05-26": {
+     "provisional": true,
+     "comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270526_508AC0000000002"
+     }
+    },
+    "2027-05-20": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270520_508AC0000000002"
+     }
+    },
+    "2027-05-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270501_508AC0000000002"
+     }
+    },
+    "2027-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270401_508AC0000000002"
+     }
+    },
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000002",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -202,18 +352,28 @@
    "title": "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律",
    "num": "令和七年法律第七号",
    "promulgate": "2025-03-31",
-   "dates": [
-    "2027-01-01",
-    "2027-04-01"
-   ],
-   "comment": "",
    "laws": [
     "地方税法"
    ],
+   "dates": {
+    "2027-04-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270401_507AC0000000007"
+     }
+    },
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_507AC0000000007"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/507AC0000000007",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -223,17 +383,21 @@
    "title": "地方税法等の一部を改正する法律",
    "num": "令和六年法律第四号",
    "promulgate": "2024-03-30",
-   "dates": [
-    "2027-01-01"
-   ],
-   "comment": "",
    "laws": [
     "地方税法"
    ],
+   "dates": {
+    "2027-01-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "地方税法": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_506AC0000000004"
+     }
+    }
+   },
    "theme": "税制改正",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/506AC0000000004",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2027-01-01"
@@ -243,19 +407,35 @@
    "title": "民法等の一部を改正する法律",
    "num": "令和八年法律第四十五号",
    "promulgate": "2026-06-24",
-   "dates": [
-    "2027-06-23",
-    "2028-12-23",
-    "2029-06-23"
-   ],
-   "comment": "",
    "laws": [
     "民法"
    ],
+   "dates": {
+    "2029-06-23": {
+     "provisional": true,
+     "comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
+     "urls": {
+      "民法": "https://laws.e-gov.go.jp/law/129AC0000000089/20290623_508AC0000000045"
+     }
+    },
+    "2028-12-23": {
+     "provisional": true,
+     "comment": "公布の日から起算して二年六月を超えない範囲内において政令で定める日",
+     "urls": {
+      "民法": "https://laws.e-gov.go.jp/law/129AC0000000089/20281223_508AC0000000045"
+     }
+    },
+    "2027-06-23": {
+     "provisional": true,
+     "comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+     "urls": {
+      "民法": "https://laws.e-gov.go.jp/law/129AC0000000089/20270623_508AC0000000045"
+     }
+    }
+   },
    "theme": "不動産・民法・会社法",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000045",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
@@ -264,17 +444,21 @@
    "title": "電気事業法の一部を改正する法律",
    "num": "令和八年法律第六十八号",
    "promulgate": "2026-07-24",
-   "dates": [
-    "2027-07-23"
-   ],
-   "comment": "",
    "laws": [
     "電気事業法"
    ],
+   "dates": {
+    "2027-07-23": {
+     "provisional": true,
+     "comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+     "urls": {
+      "電気事業法": "https://laws.e-gov.go.jp/law/339AC0000000170/20270723_508AC0000000068"
+     }
+    }
+   },
    "theme": "建設・電気・危険物の法令",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000068",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
@@ -283,17 +467,21 @@
    "title": "高圧ガス保安法等の一部を改正する法律",
    "num": "令和四年法律第七十四号",
    "promulgate": "2022-06-22",
-   "dates": [
-    "2026-12-21"
-   ],
-   "comment": "",
    "laws": [
     "高圧ガス保安法"
    ],
+   "dates": {
+    "2026-12-21": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "高圧ガス保安法": "https://laws.e-gov.go.jp/law/326AC0000000204/20261221_504AC0000000074"
+     }
+    }
+   },
    "theme": "建設・電気・危険物の法令",
    "weight": "低",
-   "url": "https://laws.e-gov.go.jp/law/504AC0000000074",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided",
     "d30:2026-12-21"
@@ -303,17 +491,21 @@
    "title": "著作権法の一部を改正する法律",
    "num": "令和八年法律第四十八号",
    "promulgate": "2026-06-24",
-   "dates": [
-    "2029-06-23"
-   ],
-   "comment": "",
    "laws": [
     "著作権法"
    ],
+   "dates": {
+    "2029-06-23": {
+     "provisional": true,
+     "comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
+     "urls": {
+      "著作権法": "https://laws.e-gov.go.jp/law/345AC0000000048/20290623_508AC0000000048"
+     }
+    }
+   },
    "theme": "著作権・AI",
    "weight": "中",
-   "url": "https://laws.e-gov.go.jp/law/508AC0000000048",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
@@ -322,18 +514,28 @@
    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律",
    "num": "令和七年法律第三十七号",
    "promulgate": "2025-05-21",
-   "dates": [
-    "2027-05-20",
-    "2028-05-20"
-   ],
-   "comment": "",
    "laws": [
     "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律"
    ],
+   "dates": {
+    "2028-05-20": {
+     "provisional": true,
+     "comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
+     "urls": {
+      "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律": "https://laws.e-gov.go.jp/law/335AC0000000145/20280520_507AC0000000037"
+     }
+    },
+    "2027-05-20": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律": "https://laws.e-gov.go.jp/law/335AC0000000145/20270520_507AC0000000037"
+     }
+    }
+   },
    "theme": "報酬改定（医療・介護・調剤）",
    "weight": "高",
-   "url": "https://laws.e-gov.go.jp/law/507AC0000000037",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "notified": [
     "decided"
    ]
