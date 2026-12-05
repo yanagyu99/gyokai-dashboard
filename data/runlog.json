@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05",
+ "run_at": "2026-12-06",
  "sources": {
   "shinbunka": {
    "name": "新文化",
@@ -20,7 +20,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.9,
+   "sec": 1.8,
    "baseline": false
   },
   "jbpa": {
@@ -31,7 +31,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.0,
+   "sec": 1.1,
    "baseline": false
   },
   "jepa_seminar": {
@@ -42,7 +42,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.1,
+   "sec": 1.3,
    "baseline": false
   },
   "jepa_news": {
@@ -64,14 +64,14 @@
    "excluded": 0,
    "unmatched": 19,
    "error": null,
-   "sec": 2.1,
+   "sec": 1.6,
    "baseline": false
   },
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
    "found": 13,
-   "new": 1,
+   "new": 0,
    "excluded": 0,
    "unmatched": 11,
    "error": null,
@@ -86,7 +86,7 @@
    "excluded": 0,
    "unmatched": 15,
    "error": null,
-   "sec": 0.2,
+   "sec": 0.1,
    "baseline": false
   },
   "nta": {
@@ -97,7 +97,7 @@
    "excluded": 4,
    "unmatched": 23,
    "error": null,
-   "sec": 0.8,
+   "sec": 0.4,
    "baseline": false
   },
   "kanpo": {
@@ -108,7 +108,7 @@
    "excluded": 0,
    "unmatched": 56,
    "error": null,
-   "sec": 3.2,
+   "sec": 3.1,
    "baseline": false
   },
   "retio": {
@@ -119,7 +119,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.9,
+   "sec": 2.1,
    "baseline": false
   },
   "jafp": {
@@ -163,7 +163,7 @@
    "excluded": 0,
    "unmatched": 14,
    "error": null,
-   "sec": 2.6,
+   "sec": 1.7,
    "baseline": false
   },
   "jctc": {
@@ -185,7 +185,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.2,
+   "sec": 2.4,
    "baseline": false
   }
  },
@@ -195,9 +195,9 @@
   "watch": 35,
   "revisions": 1441,
   "acts": 16,
-  "events": 5,
-  "baseline": true,
+  "events": 0,
+  "baseline": false,
   "errors": [],
-  "sec": 9.5
+  "sec": 7.9
  }
 }
