@@ -1,5 +1,128 @@
 [
  {
+  "id": "5e9ae84bc5f060cc",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "高橋書店＆インテージテクノスフィア、営業向け新システムで効率化",
+  "url": "https://www.shinbunka.co.jp/archives/15020",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "高橋書店がインテージテクノスフィア（以下、インテージ）とともにタブレットで書店注文入力でき、埼玉県・三好町にある流通センターから即時出荷できるシステムを共同開発。紙の注文書の約9割を電子化して効率化している。本稼働した7"
+ },
+ {
+  "id": "1dcffd587bfd31c7",
+  "source": "ndl_ca",
+  "source_name": "NDL カレントアウェアネス",
+  "group": "業界",
+  "kind": "news",
+  "title": "神戸市、「書店・文化施設を巡るスタンプラリー」を開催",
+  "url": "https://current.ndl.go.jp/car/288352",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "2026年12月14日から2027年1月17日まで、神戸市が、「書店・文化施設を巡るスタンプラリー」を開催します。 全国的に書店や出版社が減少し読書離れが進む中、神戸市では「神戸「本」の文化振興プロジェクト」として、書店や出版社等と連携し、新たな読者層の開拓につなげていく取組を行っています。その取組の一環として、市内の書店や市の文化施設を回遊するきっかけをつくるため、デジタルスタンプラリーを初開催"
+ },
+ {
+  "id": "6c084fa9d9e1565e",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "【移転】文永堂出版",
+  "url": "https://www.shinbunka.co.jp/archives/15034",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "12月17日、下記の住所に移転する。業務開始は12月21日。 〒113―0033　東京都文京区本郷3―26-1　本郷宮田ビル4階（電話・FAX番号は従来通り） なお、12月16日〜20日は移転作業のため休業する。"
+ },
+ {
+  "id": "c46f3ab398724ebf",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "【人事・組織変更】講談社、広報室にリスク管理部新設",
+  "url": "https://www.shinbunka.co.jp/archives/15032",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-09",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "12月1日付で、広報室にリスク管理部を新設したほか、第三事業本部やライツ・メディアビジネス本部の一部を再編するなどの機構改編を行った。 また同日付で、広報室室長・鈴木崇之氏がリスク管理部部長兼務に、社長室室長・高見洋平氏"
+ },
+ {
+  "id": "6e6764bc69f28ac7",
+  "source": "shiken",
+  "source_name": "電気技術者試験センター",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "第一種電気工事士 下期技能試験 結果発表（Web公表）は12月11日（金）12時から",
+  "url": "https://www.shiken.or.jp/ecee-overview/news/2026/12/001989.html",
+  "date": null,
+  "first_seen": "2026-12-09",
+  "score": 4.5,
+  "important": true,
+  "labels": [
+   "第1種電気工事士"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "88aca2d2606a5616",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "旅行業法の規定に基づく登録研修期間の登録をした件（観光庁二四） 5",
+  "url": "https://www.kanpo.go.jp/20261208/20261208h01844/20261208h018440005f.html",
+  "date": null,
+  "first_seen": "2026-12-09",
+  "score": 3.5,
+  "important": true,
+  "labels": [
+   "国内旅行業務取扱管理者",
+   "旅行業・観光"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "6b920aea7183dea7",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "最低賃金の改正決定に関する公示（福島労働局最低賃金公示二） 9",
+  "url": "https://www.kanpo.go.jp/20261208/20261208h01844/20261208h018440009f.html",
+  "date": null,
+  "first_seen": "2026-12-09",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "c4cfc45886ba4efb",
   "source": "shinbunka",
   "source_name": "新文化",
