@@ -1,5 +1,125 @@
 [
  {
+  "id": "a57659dc9bc9fd2c",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "鷹野凌氏：新春講演会「2027年の電子出版はどうなる?」 今年で13年目、毎年、ご好評をいただいている年始恒例のセミナーです。HON.jp News Blog 編集長の鷹野凌氏が、2026年の電子出版…",
+  "url": "https://www.jepa.or.jp/seminar/20270188/",
+  "date": "2027-01-08",
+  "first_seen": "2026-12-10",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "c9f28b0ef23a4513",
+  "source": "shiken",
+  "source_name": "電気技術者試験センター",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "（土）、12月13日（日）に、令和8年度第二種電気工事士下期技能試験を予定どおり実施に向け準備を進めております",
+  "url": "https://www.shiken.or.jp/ecee-overview/news/2026/12/001981.html",
+  "date": "2026-12-12",
+  "first_seen": "2026-12-10",
+  "score": 4.0,
+  "important": true,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "6d7241d9cfc94192",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260237&Mode=1",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/09 案の公示日：2026/10/26 受付締切日時：2026/11/26 00:00 命令等の公布日：2026/12/09 提出意見数：9 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局国民健康保険課"
+ },
+ {
+  "id": "fd6aa6194da3a56c",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260291&Mode=0",
+  "date": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "報酬改定（医療・介護・調剤）"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/08 受付締切日時：2027/01/07 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）"
+ },
+ {
+  "id": "e6c9e04fdbcbff62",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260292&Mode=0",
+  "date": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "報酬改定（医療・介護・調剤）"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/08 受付締切日時：2027/01/07 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）"
+ },
+ {
+  "id": "5199cc28e84dea1f",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働保険審査官及び労働保険審査会法第五条の規定に基づく関係労働者を代表する者の候補者の推薦について（厚生労働省） 7",
+  "url": "https://www.kanpo.go.jp/20261209/20261209h01845/20261209h018450007f.html",
+  "date": null,
+  "first_seen": "2026-12-10",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "6fa538115063acb1",
+  "source": "jbpa",
+  "source_name": "書協",
+  "group": "業界",
+  "kind": "news",
+  "title": "Pub Globe Japan",
+  "url": "https://pubglobalbridge.jp/",
+  "date": null,
+  "first_seen": "2026-12-10",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "5e9ae84bc5f060cc",
   "source": "shinbunka",
   "source_name": "新文化",
