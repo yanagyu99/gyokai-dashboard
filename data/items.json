@@ -1,5 +1,60 @@
 [
  {
+  "id": "1406d85e6548e0a0",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260235&Mode=1",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-13",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/11 案の公示日：2026/10/22 受付締切日時：2026/11/23 17:00 命令等の公布日：2026/12/11 提出意見数：8 カテゴリー：労働 問合せ先（所管省庁・部局名等）：労働基準局労災管理課\n電話：03-3502-6292"
+ },
+ {
+  "id": "1208e15b06698259",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-13",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/11 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局高齢者医療課　電話：03-3595-2090"
+ },
+ {
+  "id": "56ab226ccd3d0ab1",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-13",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "建設・電気・危険物の法令"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：工業 問合せ先（所管省庁・部局名等）：資源エネルギー庁電力・ガス事業部電力産業・市場室",
+  "law_news": true
+ },
+ {
   "id": "b7c650f52dcb7d7a",
   "source": "shinbunka",
   "source_name": "新文化",
