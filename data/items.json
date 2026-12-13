@@ -1,5 +1,21 @@
 [
  {
+  "id": "3e85e1d4db638f7e",
+  "source": "shiken",
+  "source_name": "電気技術者試験センター",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "令和8年度第二種電気工事士下期技能試験(12月12日及び13日実施)の問題、解答及び判断基準について",
+  "url": "https://www.shiken.or.jp/ecee-overview/news/2026/12/001992.html",
+  "date": null,
+  "first_seen": "2026-12-14",
+  "score": 4.0,
+  "important": true,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "1406d85e6548e0a0",
   "source": "egov_pcm_result",
   "source_name": "パブリック・コメント（結果公示）",
