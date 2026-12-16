@@ -1,5 +1,179 @@
 [
  {
+  "id": "19eda9265be3d47e",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "「紀伊國屋書籍販売文庫大賞」、初の受賞作に講談社『十戒』",
+  "url": "https://www.shinbunka.co.jp/archives/15104",
+  "date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "紀伊國屋書店の子会社、紀伊國屋書籍販売が企画する「紀伊國屋書籍販売文庫大賞2026」の受賞作が夕木春央『十戒』（講談社）に決まった。12月16日発表。紀伊國屋書店グループ102店舗は同日から来年2月15日にかけ、受賞を記"
+ },
+ {
+  "id": "39522b1e05ff368b",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "紀伊國屋書店オールナイトフェス「KINOFES 2027」、来年1月23日に開催へ",
+  "url": "https://www.shinbunka.co.jp/archives/15098",
+  "date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "紀伊國屋書店新宿本店は来年1月23日午後8時半から翌24日午前6時にかけ、オールナイトフェス「KINOFES 2027」を開催する。作家、書店員、編集者、インフルエンサーといった本に関わる著名人70人超が出演。閉店後の新"
+ },
+ {
+  "id": "a835f9e1c64b30cf",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "日本図書普及、電子書籍ストア「ブックライブ」と決済連携",
+  "url": "https://www.shinbunka.co.jp/archives/15106",
+  "date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "日本図書普及はこのほど、図書カードNEXTとBookLiveが運営する電子書籍サイト「ブックライブ」と連携。買いものをする際、同カードNEXTの裏面、図書カードネットギフト画面に記載されるID・PIN番号を入力すると支払"
+ },
+ {
+  "id": "5226049006ff4556",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "リラィアブル、札幌市の除排雪に1000万円寄付へ",
+  "url": "https://www.shinbunka.co.jp/archives/15102",
+  "date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "コーチャンフォーグループのリラィアブルは札幌市が抱える除排雪の課題解決を支援するため、1000万円を寄附することを決めた。企業版ふるさと納税制度を活用する。合わせて、除排雪を担う人材不足、費用高騰、市民の安全確保など、喫"
+ },
+ {
+  "id": "6f562057599cf886",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "小学館がオーディオブック配信数3100点突破、前年から約700点増",
+  "url": "https://www.shinbunka.co.jp/archives/15096",
+  "date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "score": 1.0,
+  "important": false,
+  "labels": [
+   "電子出版・アクセシビリティ"
+  ],
+  "baseline": false,
+  "summary": "小学館は12月15日、2026年度の読書バリアフリーとアクセシビリティに関する施策を取りまとめて発表した。オーディオブックの点数は26年12月時点で累計3100点を突破。前年同月から約700点増加している。本屋大賞ノミネ"
+ },
+ {
+  "id": "cf1cffe824710383",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "林 和弘氏：出版はどこから来て、どこへ向かうのか ――電子出版40年とAIが変える知識創造の仕組み 17世紀、印刷技術と学術ジャーナルの成立は、科学者の知識共有を支え、近代科学の発展に重要な役割を果た…",
+  "url": "https://www.jepa.or.jp/sem/20261215/",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-17",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "ba51b337910adf5b",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "最低賃金の改正決定に関する公示（岩手労働局最低賃金公示二～四、茨城同五） 6",
+  "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500006f.html",
+  "date": null,
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "34d07e8e5931b850",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働保険審査官及び労働保険審査会法第五条の規定に基づく関係労働者を代表する者の候補者の推薦について（厚生労働省） 7",
+  "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500007f.html",
+  "date": null,
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "b4296e9b3c4b9b4c",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働者災害補償保険法等の一部を改正する法律の一部の施行期日を定める政令（三七九） 5",
+  "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+  "date": null,
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "669b0b81f0eb3151",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令（三八〇） 5",
+  "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+  "date": null,
+  "first_seen": "2026-12-17",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "03f7b84fa6b7abde",
   "source": "shinbunka",
   "source_name": "新文化",
