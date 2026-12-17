@@ -431,6 +431,13 @@
      "urls": {
       "民法": "https://laws.e-gov.go.jp/law/129AC0000000089/20270623_508AC0000000045"
      }
+    },
+    "2027-06-01": {
+     "provisional": false,
+     "comment": "",
+     "urls": {
+      "民法": "https://laws.e-gov.go.jp/law/129AC0000000089/20270601_508AC0000000045"
+     }
     }
    },
    "theme": "不動産・民法・会社法",

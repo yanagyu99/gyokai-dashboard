@@ -1,33 +1,33 @@
 {
- "run_at": "2026-12-17",
+ "run_at": "2026-12-18",
  "sources": {
   "shinbunka": {
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 5,
-   "excluded": 3,
+   "new": 2,
+   "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.7,
+   "sec": 0.8,
    "baseline": false
   },
   "shinbunka_headline": {
    "name": "新文化 本紙ヘッドライン",
    "how": "RSS https://www.shinbunka.co.jp/cat/headline/feed",
    "found": 10,
-   "new": 0,
+   "new": 1,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.7,
+   "sec": 1.9,
    "baseline": false
   },
   "jbpa": {
    "name": "書協",
    "how": "ページ解析",
-   "found": 20,
-   "new": 0,
+   "found": 21,
+   "new": 1,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
@@ -37,12 +37,12 @@
   "jepa_seminar": {
    "name": "JEPA セミナー",
    "how": "ページ解析",
-   "found": 13,
-   "new": 1,
+   "found": 12,
+   "new": 0,
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.2,
+   "sec": 1.5,
    "baseline": false
   },
   "jepa_news": {
@@ -60,33 +60,33 @@
    "name": "NDL カレントアウェアネス",
    "how": "RSS",
    "found": 20,
-   "new": 0,
+   "new": 1,
    "excluded": 0,
-   "unmatched": 19,
+   "unmatched": 18,
    "error": null,
-   "sec": 1.4,
+   "sec": 1.3,
    "baseline": false
   },
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
-   "found": 19,
+   "found": 13,
    "new": 0,
    "excluded": 0,
-   "unmatched": 19,
+   "unmatched": 13,
    "error": null,
-   "sec": 0.7,
+   "sec": 0.3,
    "baseline": false
   },
   "egov_pcm_result": {
    "name": "パブリック・コメント（結果公示）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_result.xml",
-   "found": 17,
-   "new": 0,
+   "found": 14,
+   "new": 1,
    "excluded": 0,
-   "unmatched": 17,
+   "unmatched": 13,
    "error": null,
-   "sec": 0.4,
+   "sec": 0.3,
    "baseline": false
   },
   "nta": {
@@ -96,19 +96,19 @@
    "new": 0,
    "excluded": 0,
    "unmatched": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nta.go.jp/information/news/index.htm",
-   "sec": 0.1,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.nta.go.jp/information/news/index.htm",
+   "sec": 0.6,
    "baseline": false
   },
   "kanpo": {
    "name": "官報（目次）",
    "how": "ページ解析",
-   "found": 62,
-   "new": 4,
+   "found": 60,
+   "new": 1,
    "excluded": 0,
-   "unmatched": 56,
+   "unmatched": 58,
    "error": null,
-   "sec": 3.1,
+   "sec": 2.7,
    "baseline": false
   },
   "retio": {
@@ -119,7 +119,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.1,
+   "sec": 2.2,
    "baseline": false
   },
   "jafp": {
@@ -130,7 +130,7 @@
    "excluded": 0,
    "unmatched": 2,
    "error": null,
-   "sec": 0.5,
+   "sec": 0.7,
    "baseline": false
   },
   "kentei": {
@@ -152,7 +152,7 @@
    "excluded": 0,
    "unmatched": 12,
    "error": null,
-   "sec": 1.7,
+   "sec": 1.5,
    "baseline": false
   },
   "exam": {
@@ -163,7 +163,7 @@
    "excluded": 0,
    "unmatched": 15,
    "error": null,
-   "sec": 2.2,
+   "sec": 2.6,
    "baseline": false
   },
   "jctc": {
@@ -172,9 +172,9 @@
    "found": 9,
    "new": 0,
    "excluded": 0,
-   "unmatched": 8,
+   "unmatched": 9,
    "error": null,
-   "sec": 1.3,
+   "sec": 1.2,
    "baseline": false
   },
   "shiken": {
@@ -185,7 +185,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.8,
+   "sec": 2.3,
    "baseline": false
   }
  },
@@ -198,6 +198,6 @@
   "events": 0,
   "baseline": false,
   "errors": [],
-  "sec": 7.6
+  "sec": 8.2
  }
 }
