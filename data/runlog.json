@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-19",
+ "run_at": "2026-12-20",
  "sources": {
   "shinbunka": {
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 2,
+   "new": 0,
    "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.7,
+   "sec": 0.6,
    "baseline": false
   },
   "shinbunka_headline": {
@@ -20,7 +20,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.0,
+   "sec": 1.5,
    "baseline": false
   },
   "jbpa": {
@@ -31,7 +31,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.1,
+   "sec": 0.9,
    "baseline": false
   },
   "jepa_seminar": {
@@ -53,40 +53,40 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.5,
+   "sec": 1.3,
    "baseline": false
   },
   "ndl_ca": {
    "name": "NDL カレントアウェアネス",
    "how": "RSS",
    "found": 20,
-   "new": 2,
+   "new": 0,
    "excluded": 0,
    "unmatched": 17,
    "error": null,
-   "sec": 1.5,
+   "sec": 1.1,
    "baseline": false
   },
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
-   "found": 14,
-   "new": 2,
+   "found": 19,
+   "new": 0,
    "excluded": 0,
-   "unmatched": 12,
+   "unmatched": 17,
    "error": null,
-   "sec": 0.8,
+   "sec": 3.8,
    "baseline": false
   },
   "egov_pcm_result": {
    "name": "パブリック・コメント（結果公示）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_result.xml",
-   "found": 15,
-   "new": 2,
+   "found": 35,
+   "new": 8,
    "excluded": 0,
-   "unmatched": 12,
+   "unmatched": 24,
    "error": null,
-   "sec": 0.1,
+   "sec": 1.9,
    "baseline": false
   },
   "nta": {
@@ -97,18 +97,18 @@
    "excluded": 4,
    "unmatched": 23,
    "error": null,
-   "sec": 0.4,
+   "sec": 0.6,
    "baseline": false
   },
   "kanpo": {
    "name": "官報（目次）",
    "how": "ページ解析",
    "found": 108,
-   "new": 12,
+   "new": 0,
    "excluded": 0,
    "unmatched": 90,
    "error": null,
-   "sec": 3.0,
+   "sec": 1.4,
    "baseline": false
   },
   "retio": {
@@ -119,7 +119,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.1,
+   "sec": 1.4,
    "baseline": false
   },
   "jafp": {
@@ -130,7 +130,7 @@
    "excluded": 0,
    "unmatched": 2,
    "error": null,
-   "sec": 0.6,
+   "sec": 0.4,
    "baseline": false
   },
   "kentei": {
@@ -141,18 +141,18 @@
    "excluded": 4,
    "unmatched": 2,
    "error": null,
-   "sec": 1.2,
+   "sec": 0.8,
    "baseline": false
   },
   "anta": {
    "name": "全国旅行業協会",
    "how": "ページ解析",
    "found": 19,
-   "new": 1,
+   "new": 0,
    "excluded": 0,
    "unmatched": 12,
    "error": null,
-   "sec": 1.6,
+   "sec": 2.0,
    "baseline": false
   },
   "exam": {
@@ -163,7 +163,7 @@
    "excluded": 0,
    "unmatched": 15,
    "error": null,
-   "sec": 2.3,
+   "sec": 1.3,
    "baseline": false
   },
   "jctc": {
@@ -174,7 +174,7 @@
    "excluded": 0,
    "unmatched": 9,
    "error": null,
-   "sec": 1.5,
+   "sec": 1.1,
    "baseline": false
   },
   "shiken": {
@@ -185,7 +185,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 2.0,
+   "sec": 1.3,
    "baseline": false
   }
  },
@@ -198,6 +198,6 @@
   "events": 0,
   "baseline": false,
   "errors": [],
-  "sec": 8.6
+  "sec": 6.9
  }
 }

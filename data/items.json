@@ -1,5 +1,149 @@
 [
  {
+  "id": "19005efe0dda96e7",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「令和９年４月１日以後に行われる飲食料品の譲渡に適用される消費税率等に関する取扱いについて（法令解釈通達）」に対する意見公募について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=410080076&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日： 受付締切日時： 命令等の公布日：2026/12/18 提出意見数：0 カテゴリー：国税 問合せ先（所管省庁・部局名等）：国税庁課税部軽減税率・インボイス制度対応室"
+ },
+ {
+  "id": "593bfeda55b885f1",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "令和九年度及び令和十年度の飲食料品に係る消費税率の臨時的な引下げに関する政令について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395091162&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日： 受付締切日時： 命令等の公布日：2026/12/18 提出意見数：0 カテゴリー：国税 問合せ先（所管省庁・部局名等）：財務省主税局税制第二課消費税係\n電話 03-3581-2608（内線5934）"
+ },
+ {
+  "id": "ab409c2ab188cbdb",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "令和九年度及び令和十年度の飲食料品に係る消費税率の臨時的な引下げに関する省令について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395091164&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日： 受付締切日時： 命令等の公布日：2026/12/18 提出意見数：0 カテゴリー：国税 問合せ先（所管省庁・部局名等）：財務省主税局税制第二課消費税係\n電話 03-3581-2608（内線6287）"
+ },
+ {
+  "id": "a6149b5ce02b7a93",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260131&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日：2026/08/07 受付締切日時：2026/09/06 23:59 命令等の公布日：2026/12/18 提出意見数：16 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局医療課"
+ },
+ {
+  "id": "84ed6cc8a992f4c4",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260132&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日：2026/08/13 受付締切日時：2026/09/12 23:59 命令等の公布日：2026/12/18 提出意見数：15 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局医療課"
+ },
+ {
+  "id": "53823cf31565b4c7",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "文化審議会文化財分科会企画調査会による答申（素案）に関するパブリックコメント（意見公募手続）の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001510&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "著作権・AI"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日：2026/10/01 受付締切日時：2026/10/30 23:59 命令等の公布日：2026/12/18 提出意見数：43 カテゴリー：文化 問合せ先（所管省庁・部局名等）：文化庁文化資源政策・記念物課\n電話:075-451-4111（内線：9653）"
+ },
+ {
+  "id": "eef5bfab1480a9a4",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "確定拠出年金法施行規則の一部を改正する省令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260238&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日：2026/10/26 受付締切日時：2026/11/25 23:59 命令等の公布日：2026/12/18 提出意見数：8 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省年金局企業年金・個人年金課"
+ },
+ {
+  "id": "0220617334732824",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "雇用保険法施行規則の一部を改正する省令案に関する意見募集の結果について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260245&Mode=1",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-20",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/18 案の公示日：2026/11/02 受付締切日時：2026/12/02 23:59 命令等の公布日：2026/12/18 提出意見数：13 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省職業安定局雇用政策課労働移動支援室\n代表番号：03-5253-1111（内線5787）"
+ },
+ {
   "id": "9f566e93a61457df",
   "source": "ndl_ca",
   "source_name": "NDL カレントアウェアネス",
