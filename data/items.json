@@ -1,5 +1,109 @@
 [
  {
+  "id": "4cbded2c4bd6afed",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "【訃報】及川清氏（おいかわ・きよし＝養賢堂会長）",
+  "url": "https://www.shinbunka.co.jp/archives/15150",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "12月19日に死去した。82歳。通夜は12月21日午後6時から、東京都文京区本駒込3-19-17の曹洞宗 吉祥寺で執り行われる。葬儀・告別式は翌22日午後1時から同所で。喪主は妻の公子氏。 故人の生前の遺志により、「お香"
+ },
+ {
+  "id": "86c886c4ed458ae7",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "JMAM、26年の漢字に「高」、27年の漢字に「安」を選出",
+  "url": "https://www.shinbunka.co.jp/archives/15147",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "日本能率協会マネジメントセンターはこのほど、「来年の漢字キャンペーン〜2027年への想いを表す一文字を大募集〜」を実施し、「今年の漢字」と「来年の漢字」をウェブアンケートで募集。26年の漢字は「高」、27年の漢字は「安」"
+ },
+ {
+  "id": "a47542a776ce0df3",
+  "source": "ndl_ca",
+  "source_name": "NDL カレントアウェアネス",
+  "group": "業界",
+  "kind": "news",
+  "title": "【イベント】文部科学省、「図書館における視覚障害者等の読書環境の整備に関する研修会～全国調査から見る現状と今後の読書バリアフリーの推進に向けて～」（2/5・オンライン）",
+  "url": "https://current.ndl.go.jp/car/288843",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "score": 1.0,
+  "important": false,
+  "labels": [
+   "電子出版・アクセシビリティ"
+  ],
+  "baseline": false,
+  "summary": "2027年2月5日、文部科学省が、日本図書館協会（JLA）との共催により、「図書館における視覚障害者等の読書環境の整備に関する研修会～全国調査から見る現状と今後の読書バリアフリーの推進に向けて～」を、オンラインで開催します。 視覚障害者等の読書に困難のある人々の読書環境の実情を知ってもらい、今後、それぞれが読書バリアフリーの実現のために取り組むべき課題を具体的に考えていくことを目的として、有識者に"
+ },
+ {
+  "id": "83ed836351b9a8d2",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0",
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "不動産・民法・会社法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/21 受付締切日時：2027/01/21 00:00 カテゴリー：環境保全 問合せ先（所管省庁・部局名等）：環境省環境再生・資源循環局\nポリ塩化ビフェニル廃棄物処理推進室（03-6457-9096）\n\""
+ },
+ {
+  "id": "d8f824b202b3c0de",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0",
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/21 受付締切日時：2027/01/20 10:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省年金局年金課"
+ },
+ {
+  "id": "a6a6ad53f2a40fcb",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "最低賃金の改正決定に関する公示（静岡労働局最低賃金公示二・三） 10",
+  "url": "https://www.kanpo.go.jp/20261221/20261221h01853/20261221h018530010f.html",
+  "date": null,
+  "first_seen": "2026-12-22",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "19005efe0dda96e7",
   "source": "egov_pcm_result",
   "source_name": "パブリック・コメント（結果公示）",
