@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-22",
+ "run_at": "2026-12-23",
  "sources": {
   "shinbunka": {
    "name": "新文化",
    "how": "RSS https://www.shinbunka.co.jp/cat/newsflash/feed",
    "found": 10,
-   "new": 2,
+   "new": 5,
    "excluded": 2,
    "unmatched": 0,
    "error": null,
-   "sec": 0.6,
+   "sec": 0.9,
    "baseline": false
   },
   "shinbunka_headline": {
@@ -20,7 +20,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.3,
+   "sec": 1.8,
    "baseline": false
   },
   "jbpa": {
@@ -31,7 +31,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.1,
+   "sec": 1.0,
    "baseline": false
   },
   "jepa_seminar": {
@@ -42,7 +42,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.2,
+   "sec": 1.5,
    "baseline": false
   },
   "jepa_news": {
@@ -53,40 +53,40 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.0,
+   "sec": 1.6,
    "baseline": false
   },
   "ndl_ca": {
    "name": "NDL カレントアウェアネス",
    "how": "RSS",
    "found": 20,
-   "new": 1,
+   "new": 0,
    "excluded": 0,
    "unmatched": 16,
    "error": null,
-   "sec": 1.5,
+   "sec": 1.2,
    "baseline": false
   },
   "egov_pcm": {
    "name": "パブリック・コメント（意見募集）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
-   "found": 18,
-   "new": 2,
+   "found": 12,
+   "new": 0,
    "excluded": 0,
-   "unmatched": 14,
+   "unmatched": 10,
    "error": null,
-   "sec": 0.5,
+   "sec": 0.4,
    "baseline": false
   },
   "egov_pcm_result": {
    "name": "パブリック・コメント（結果公示）",
    "how": "RSS https://public-comment.e-gov.go.jp/rss/pcm_result.xml",
-   "found": 33,
+   "found": 34,
    "new": 0,
    "excluded": 0,
-   "unmatched": 23,
+   "unmatched": 25,
    "error": null,
-   "sec": 0.2,
+   "sec": 0.1,
    "baseline": false
   },
   "nta": {
@@ -103,12 +103,12 @@
   "kanpo": {
    "name": "官報（目次）",
    "how": "ページ解析",
-   "found": 99,
-   "new": 1,
+   "found": 71,
+   "new": 0,
    "excluded": 0,
-   "unmatched": 97,
+   "unmatched": 71,
    "error": null,
-   "sec": 2.1,
+   "sec": 2.5,
    "baseline": false
   },
   "retio": {
@@ -119,29 +119,29 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.4,
+   "sec": 2.1,
    "baseline": false
   },
   "jafp": {
    "name": "日本FP協会",
    "how": "ページ解析",
-   "found": 3,
+   "found": 2,
    "new": 0,
    "excluded": 0,
-   "unmatched": 2,
+   "unmatched": 1,
    "error": null,
-   "sec": 0.5,
+   "sec": 0.6,
    "baseline": false
   },
   "kentei": {
    "name": "日本商工会議所（検定）",
    "how": "RSS（ページ内で発見）https://www.kentei.ne.jp/feed",
    "found": 10,
-   "new": 0,
+   "new": 1,
    "excluded": 4,
    "unmatched": 2,
    "error": null,
-   "sec": 0.7,
+   "sec": 1.3,
    "baseline": false
   },
   "anta": {
@@ -152,7 +152,7 @@
    "excluded": 0,
    "unmatched": 12,
    "error": null,
-   "sec": 1.9,
+   "sec": 1.6,
    "baseline": false
   },
   "exam": {
@@ -163,7 +163,7 @@
    "excluded": 0,
    "unmatched": 15,
    "error": null,
-   "sec": 1.7,
+   "sec": 2.3,
    "baseline": false
   },
   "jctc": {
@@ -174,7 +174,7 @@
    "excluded": 0,
    "unmatched": 9,
    "error": null,
-   "sec": 0.5,
+   "sec": 1.3,
    "baseline": false
   },
   "shiken": {
@@ -185,7 +185,7 @@
    "excluded": 0,
    "unmatched": 0,
    "error": null,
-   "sec": 1.5,
+   "sec": 2.5,
    "baseline": false
   }
  },
@@ -198,6 +198,6 @@
   "events": 0,
   "baseline": false,
   "errors": [],
-  "sec": 7.4
+  "sec": 10.8
  }
 }
