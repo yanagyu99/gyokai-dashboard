@@ -1,5 +1,164 @@
 [
  {
+  "id": "20e756b45d592b25",
+  "source": "ndl_ca",
+  "source_name": "NDL カレントアウェアネス",
+  "group": "業界",
+  "kind": "news",
+  "title": "本の未来と読者を考える書店・図書館等による連携協議会、イベント「令和8年度 書店と図書館がつなぐ未来の読者」を各地で開催",
+  "url": "https://current.ndl.go.jp/car/289102",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "出版流通・業界動向"
+  ],
+  "baseline": false,
+  "summary": "2027年1月から2月にかけて、本の未来と読者を考える書店・図書館等による連携協議会が、イベント「令和8年度　書店と図書館がつなぐ未来の読者」を開催します。 2026年に続き2年連続の開催で、今回は、鹿児島県霧島市、島根県松江市、長野県岡谷市、高知県高知市において、一般公開の記念講演会のほか、関係者の合同研修会が実施される予定です。 同協議会は、書店と図書館等が一緒になって未来の読者を増やし、読書"
+ },
+ {
+  "id": "cc3438929e8220bd",
+  "source": "shinbunka",
+  "source_name": "新文化",
+  "group": "業界",
+  "kind": "news",
+  "title": "「上野の森 親子ブックフェスタ」来年5月4･5日に開催、出展社を募集",
+  "url": "https://www.shinbunka.co.jp/archives/15181",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": "「上野の森 親子ブックフェスタ2027」が来年5月4・5日、東京・台東区の上野恩賜公園および周辺施設で開催される。出版社による絵本の謝恩価格販売、サイン会、ワークショップなどを行う屋外イベント。子どもの読書推進会議、日本"
+ },
+ {
+  "id": "423c673ad8d747d5",
+  "source": "ndl_ca",
+  "source_name": "NDL カレントアウェアネス",
+  "group": "業界",
+  "kind": "news",
+  "title": "【イベント】文字・活字文化推進機構等、読書バリアフリーサポーター養成講座＜1Day特別編＞外国にルーツのある人への支援入門セミナー（2/14・東京都、2/27・大阪府）",
+  "url": "https://current.ndl.go.jp/car/289094",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-24",
+  "score": 1.0,
+  "important": false,
+  "labels": [
+   "電子出版・アクセシビリティ"
+  ],
+  "baseline": false,
+  "summary": "2027年2月14日と2月27日に、公益財団法人文字・活字文化推進機構と公益財団法人笹川平和財団の共催により、読書バリアフリーサポーター養成講座＜1Day特別編＞外国にルーツのある人への支援入門セミナーが開催されます。2月14日は日本出版クラブ（東京都千代田区）、2月27日はギャラリーよみうり（大阪府大阪市）を会場として行われます（同内容）。 読書バリアフリーサポーター養成講座は、読書バリアフリー"
+ },
+ {
+  "id": "5b17ce874a209cd5",
+  "source": "kentei",
+  "source_name": "日本商工会議所（検定）",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "【募集を終了しました】日商簿記検定２級・３級モニター受験者募集のお知らせ",
+  "url": "https://www.kentei.ne.jp/52121",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-24",
+  "score": 4.5,
+  "important": true,
+  "labels": [
+   "日商簿記（2級・3級）",
+   "試験制度の変更（全資格共通）"
+  ],
+  "baseline": false,
+  "summary": "2026年12月22日 日本商工会議所 日本商工会議所は、公益財団法人 日本英語検定協会がデジタル庁から受託した「マイナンバーカードを活用した資格試験における本人確認および結果証明に関する実証実験」に参画しております。 これに伴い、受験料無料で日商簿記検定（2級・3級）を受験いただけるモニターを募集しています（先着40名・12月28日締切）。現在学習を進められている方は、ぜひこの機会をご活用くださ"
+ },
+ {
+  "id": "ae99b826efdaad08",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "金原俊氏：医書デジタル化の 40 年 ――出版からサービス構築への転換 この 40 年間、医書出版の電子化を推進してきましたが、その間、ずっと心がけてきたのは、自らサービスを構築する、と言う事でした。…",
+  "url": "https://www.jepa.or.jp/sem/20261222/",
+  "date": "2026-12-22",
+  "first_seen": "2026-12-24",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "f9460993c137f12a",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "介護保険の国庫負担金の算定等に関する政令の一部を改正する政令（三九八） 7",
+  "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760007f.html",
+  "date": null,
+  "first_seen": "2026-12-24",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "報酬改定（医療・介護・調剤）"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "5e8fbec937edf37b",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "著作権法施行規則の一部を改正する省令（文部科学三四） 8",
+  "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760008f.html",
+  "date": null,
+  "first_seen": "2026-12-24",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "著作権・AI"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "0e07d4b6d64177ea",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働基準法施行規則第三十八条の七から第三十八条の九までの規定に基づき、休業補償の額の算定に当たり用いる率の一部を改正する件（厚生労働四二〇） 40",
+  "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760040f.html",
+  "date": null,
+  "first_seen": "2026-12-24",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "5949ee79967caa97",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "労働者災害補償保険法第八条の二第一項第二号の規定に基づく休業補償給付、複数事業労働者休業給付又は休業給付に係る給付基礎日額の算定に用いる厚生労働大臣が定める率の一部を改正する件（同四二一） 51",
+  "url": "https://www.kanpo.go.jp/20261223/20261223g00276/20261223g002760051f.html",
+  "date": null,
+  "first_seen": "2026-12-24",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "af067947e7838f16",
   "source": "kentei",
   "source_name": "日本商工会議所（検定）",
