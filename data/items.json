@@ -1,5 +1,146 @@
 [
  {
+  "id": "da333b3d988ad278",
+  "source": "kentei",
+  "source_name": "日本商工会議所（検定）",
+  "group": "実施団体",
+  "kind": "news",
+  "title": "【第174回簿記検定試験（2級・3級）】受験者データを掲載しました",
+  "url": "https://www.kentei.ne.jp/52181",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "score": 4.0,
+  "important": true,
+  "labels": [
+   "日商簿記（2級・3級）"
+  ],
+  "baseline": false,
+  "summary": "2026年12月25日 日本商工会議所 商工会議所の簿記検定試験は、簿記の普及向上を通じて、企業経営の健全化と経済社会の発展に寄与することを目的として施行しており、2026年11月15日（日）の試験で174回目となりました。 受験者データについては、以下をご参照ください。 なお、1級のデータについては、１月上旬に掲載いたします。 受験者データ 第174回簿記検定試験をはじめ、これまでに施行した各回"
+ },
+ {
+  "id": "e6ac08967e4b8b07",
+  "source": "nta",
+  "source_name": "国税庁",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "令和８年熊本地震に係る「特定非常災害の発生直後の価額」（相続税・贈与税関係）を求めるための「調整率」の公開予定日について（PDF/36KB）",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/saigai/r8/kumamoto/pdf/0026012-043.pdf",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "税制改正"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "c2cb4418563b0eb4",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「知的財産推進計画2027」の策定に向けた意見募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "不動産・民法・会社法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/25 23:59 カテゴリー：産業一般 問合せ先（所管省庁・部局名等）：内閣府　知的財産戦略推進事務局　(総括担当)\n電話番号：０３－３５８１－０３２４"
+ },
+ {
+  "id": "2d34f09a7731a21c",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「一級建築士試験制度の見直しに関する中間報告（案）」に対する意見募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260733&Mode=0",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-26",
+  "score": 3.5,
+  "important": true,
+  "labels": [
+   "試験制度の変更（全資格共通）",
+   "1級建築士"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/24 受付締切日時：2027/01/23 09:30 カテゴリー：建築、住宅 問合せ先（所管省庁・部局名等）：国土交通省住宅局建築指導課"
+ },
+ {
+  "id": "6fa269066c03cde0",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260290&Mode=0",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-26",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/24 受付締切日時：2027/01/23 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：年金局事業管理課法令係"
+ },
+ {
+  "id": "fc54d75a270c7735",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律第十九条第二項の厚生労働大臣の定める率及び失業保険法及び労働者災害…",
+  "url": "https://www.kanpo.go.jp/20261225/20261225h01857/20261225h018570002f.html",
+  "date": null,
+  "first_seen": "2026-12-26",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "bf5a8754a92c0c97",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "海上における空対空射撃訓練及び試験並びに水上標的に対する射爆撃訓練及び試験を実施する件（同三〇一） 6",
+  "url": "https://www.kanpo.go.jp/20261225/20261225h01857/20261225h018570006f.html",
+  "date": null,
+  "first_seen": "2026-12-26",
+  "score": 2.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "123be25f62449f17",
+  "source": "kanpo",
+  "source_name": "官報（目次）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "税理士試験合格者公告（国税審議会） 416",
+  "url": "https://www.kanpo.go.jp/20261225/20261225g00280/20261225g002800416f.html",
+  "date": null,
+  "first_seen": "2026-12-26",
+  "score": 2.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
   "id": "94529f81b048ab54",
   "source": "shinbunka",
   "source_name": "新文化",
