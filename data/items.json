@@ -1,5 +1,111 @@
 [
  {
+  "id": "af7192cf4f5d07a1",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-27",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/25 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局保険課"
+ },
+ {
+  "id": "1a278137da2cf026",
+  "source": "jepa_seminar",
+  "source_name": "JEPA セミナー",
+  "group": "業界",
+  "kind": "news",
+  "title": "河村宏氏：読む権利を支える技術開発における図書館と出版の役割――すべての人が参加して創る次世代の情報インフラ 読むことは基本的人権です。その権利を支える技術は、図書館と出版が、読むことに困難のある当事…",
+  "url": "https://www.jepa.or.jp/sem/20261225/",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-27",
+  "score": 1.0,
+  "important": false,
+  "labels": [],
+  "baseline": false,
+  "summary": ""
+ },
+ {
+  "id": "f68210f7ea266722",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する整備規程審査実施要領細則 I.2.における「同等な方法」を示す通達」に関する意見募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
+  "date": "2026-12-25",
+  "first_seen": "2026-12-27",
+  "score": 1.0,
+  "important": false,
+  "labels": [
+   "ドローン"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/25 17:00 カテゴリー：航空 問合せ先（所管省庁・部局名等）：国土交通省航空局安全部無人航空機安全課"
+ },
+ {
+  "id": "ed5c4ab8af3caf62",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "介護保険法施行規則及び東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する省令の一部を改正する省令案及び厚生労働大臣が定める地域案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260328&Mode=0",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-27",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "報酬改定（医療・介護・調剤）"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/05 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局介護保険計画課\n電話：03-3595-2890"
+ },
+ {
+  "id": "182648da75f42585",
+  "source": "egov_pcm_result",
+  "source_name": "パブリック・コメント（結果公示）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律第十九条第二項の厚生労働大臣の定める率及び失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令第十七条の規定に基づく厚生労働大臣が定める事業を廃止する件の制定に際し、意見公募手続を実施しなかった理由について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260318&Mode=1",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-27",
+  "score": 3.0,
+  "important": true,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "結果の公示日：2026/12/25 案の公示日： 受付締切日時： 命令等の公布日：2026/12/25 提出意見数：0 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省労働基準局労災管理課"
+ },
+ {
+  "id": "5f77807c77d04a8e",
+  "source": "egov_pcm",
+  "source_name": "パブリック・コメント（意見募集）",
+  "group": "法令・制度",
+  "kind": "news",
+  "title": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260326&Mode=0",
+  "date": "2026-12-24",
+  "first_seen": "2026-12-27",
+  "score": 2.0,
+  "important": false,
+  "labels": [
+   "年金・社会保険・労働法"
+  ],
+  "baseline": false,
+  "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/12 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局国民健康保険課"
+ },
+ {
   "id": "da333b3d988ad278",
   "source": "kentei",
   "source_name": "日本商工会議所（検定）",
